@@ -25,7 +25,7 @@ const fmtFecha = s => { const d = parseD(s); return d.getDate()+' de '+MESES[d.g
 function md(src){
   if(!src) return '';
   const lines = String(src).split('\n'); let out = '', i = 0;
-  const inl = t => esc(t).replace(/\*\*(.+?)\*\*/g,'<b>$1</b>').replace(/\*(.+?)\*/g,'<i>$1</i>').replace(/`(.+?)`/g,'<span class="kbd">$1</span>');
+  const inl = t => esc(t).split('`').map((seg, j) => j % 2 ? '<span class="kbd">'+seg+'</span>' : seg.replace(/\*\*(.+?)\*\*/g,'<b>$1</b>').replace(/\*(.+?)\*/g,'<i>$1</i>')).join('');
   const subl = () => { let x = ''; while(i<lines.length && /^\s{2,}- /.test(lines[i])){ x += '<li>'+inl(lines[i].replace(/^\s+- /,''))+'</li>'; i++; } return x ? '<ul>'+x+'</ul>' : ''; };
   while(i < lines.length){
     let l = lines[i];
@@ -452,7 +452,7 @@ VIEWS.quiz = () => {
     const o = q.o[k]; const shp = SHAPES[j % 4];
     let cls = 'opt'; if(a.sel === k) cls += ' sel';
     if(revealed){ if(o.ok) cls += ' right'; else if(a.sel === k) cls += ' wrong'; }
-    return `<button class="${cls}" data-act="pick" data-k="${k}" ${revealed?'disabled':''}><span class="sh" style="background:${shp.c}">${shp.s}</span><span>${esc(o.t)}</span>${revealed && (o.ok || a.sel === k || a.showAll) && o.fb ? `<span class="fb">${o.ok?'<b>Correcta.</b> ':'<b>Por qué no.</b> '}${esc(o.fb)}</span>` : ''}</button>`;
+    return `<button class="${cls}" data-act="pick" data-k="${k}" ${revealed?'disabled':''}><span class="sh" style="background:${shp.c}">${shp.s}</span><span>${esc(o.t)}</span>${revealed && o.fb ? `<span class="fb">${o.ok?'<b>Correcta.</b> ':'<b>Por qué no.</b> '}${esc(o.fb)}</span>` : ''}</button>`;
   }).join('');
   const conf = a.sel != null && !revealed && !(sim && a.conf) ? `<div class="small"><b>¿Qué tan seguro estás?</b></div><div class="conf">${[['seguro','Seguro'],['dudoso','Dudoso'],['adivine','Adiviné']].map(([v,t]) => `<button data-act="conf" data-v="${v}" style="${a.conf===v?'background:var(--yellow);color:#111536':''}">${t}</button>`).join('')}</div>` : '';
   const fund = revealed ? fundHtml(q) : '';
@@ -461,14 +461,14 @@ VIEWS.quiz = () => {
   const nav = sim ? `<details class="card tight"><summary class="small"><b>Navegador</b> · ${Object.keys(SES.ans).filter(k=>SES.ans[k].sel!=null).length} respondidas</summary><div class="navq" style="margin-top:8px">${SES.ids.map((x,i)=>`<button class="${SES.ans[x]&&SES.ans[x].sel!=null?'a':''} ${SES.flags[x]?'f':''} ${i===SES.i?'cur':''}" data-act="jump" data-i="${i}">${i+1}</button>`).join('')}</div></details>` : '';
   const btns = sim
     ? `<div class="grid2"><button class="btn ghost" data-act="prevQ" ${SES.i?'':'disabled'}>← Anterior</button>${SES.i < SES.ids.length-1 ? `<button class="btn pri" data-act="nextQ">Siguiente →</button>` : `<button class="btn red" data-act="finish">Entregar</button>`}</div><div class="grid2" style="margin-top:8px"><button class="btn sm" data-act="flag">${SES.flags[id]?'Quitar marca':'Marcar para revisar'}</button><button class="btn sm red" data-act="finish">Entregar ya</button></div>`
-    : revealed ? `<div class="grid2"><button class="btn" data-act="showAll">Ver todas las razones</button><button class="btn" data-act="askAI">Preguntar al tutor</button></div><button class="btn pri full" style="margin-top:10px" data-act="${SES.i < SES.ids.length-1 ? 'nextQ' : 'finish'}">${SES.i < SES.ids.length-1 ? 'Siguiente caso →' : 'Ver resultados'}</button>`
+    : revealed ? `<button class="btn full" data-act="askAI">Preguntar al tutor IA (con señal)</button><button class="btn pri full" style="margin-top:10px" data-act="${SES.i < SES.ids.length-1 ? 'nextQ' : 'finish'}">${SES.i < SES.ids.length-1 ? 'Siguiente caso →' : 'Ver resultados'}</button>`
     : `<button class="btn pri full" data-act="check" ${a.sel!=null && a.conf ? '' : 'disabled'}>Comprobar</button><button class="btn ghost full" style="margin-top:8px" data-act="finish">Terminar sesión</button>`;
   return head + nav + `<div class="card">${q.est === 'mm' ? `<div class="qtext stem">${esc(q.c)} ${esc(q.p)}…</div>` : `${q.c ? `<div class="caso">${esc(q.c)}</div>` : ''}<div class="qtext">${esc(q.p)}</div>`}${opts}${conf}${fund}</div>` + btns;
 };
 function fundHtml(q){
   const lib = q.lib && LMAP[q.lib];
   const url = q.url || (lib && lib.url);
-  return `<div class="fund"><dl>
+  return `${q.ex ? `<div class="lesson exp"><h3>Explicación ampliada</h3>${md(q.ex)}</div>` : ''}<div class="fund"><dl>
     <dt>Fundamento</dt><dd><b>${esc(q.n||'—')}</b>${q.art ? ' · '+esc(q.art) : ''}</dd>
     <dt>Fuente oficial</dt><dd>${url ? `<a href="${esc(url)}" target="_blank" rel="noopener">${esc(lib ? lib.ent : 'Abrir fuente')}</a>` : esc(lib ? lib.ent : (q.fuente || 'Conocimiento técnico (no normativo)'))}${lib ? ` · <a href="#ley-${lib.id}">en la biblioteca</a>` : ''}</dd>
     <dt>Dificultad · Bloom · Familia</dt><dd><span class="diff">${'●'.repeat(q.d||2)}${'○'.repeat(3-(q.d||2))}</span> · nivel ${q.b||3} · ${esc(FAM[q.f]||q.f||'—')}</dd>
@@ -509,7 +509,7 @@ VIEWS.res = () => {
   const wrong = SES.ids.filter(id => { const a = SES.ans[id]; return !a || a.sel == null || !QMAP[id].o[a.sel].ok; });
   return `<div class="card sky"><div class="between"><div><h1>${p}%</h1><div>${ok} de ${n} correctas · ${fmtMin((SES.end-SES.start)/1000)}</div></div><div class="big">${p>=80?'★':p>=65?'◆':'▲'}</div></div><p class="small" style="margin:6px 0 0">${msg}</p></div>
   <div class="card"><h3>Por módulo</h3>${Object.entries(byM).map(([mid, b]) => `<div class="between small" style="margin:6px 0"><span>${esc((MMAP[mid]||{}).t||mid)}</span><b>${b[0]}/${b[1]}</b></div><div class="bar ${b[0]/b[1]>=.8?'g':b[0]/b[1]>=.65?'y':'r'}"><i style="width:${pct(b[0],b[1])}%"></i></div>`).join('')}</div>
-  <div class="card"><h3>Revisión de lo fallado (${wrong.length})</h3>${wrong.map(id => { const q = QMAP[id]; const a = SES.ans[id] || {}; const good = q.o.find(o => o.ok); return `<details style="border-top:2px dashed rgba(0,0,0,.12);padding:8px 0"><summary class="small"><b>${esc(q.est==='mm' ? (q.c||'').slice(0,90)+'…' : q.p)}</b></summary>${q.c?`<div class="caso small">${esc(q.c)}${q.est==='mm'?' '+esc(q.p)+'…':''}</div>`:''}<div class="small"><b>Tu respuesta:</b> ${a.sel!=null?esc(q.o[a.sel].t):'sin responder'}${a.sel!=null&&q.o[a.sel].fb?'<br><i>'+esc(q.o[a.sel].fb)+'</i>':''}</div><div class="small" style="margin-top:6px"><b>Correcta:</b> ${esc(good.t)}<br><i>${esc(good.fb||'')}</i></div>${fundHtml(q)}</details>`; }).join('') || '<p class="muted">Nada que revisar.</p>'}</div>
+  <div class="card"><h3>Revisión de lo fallado (${wrong.length})</h3>${wrong.map(id => { const q = QMAP[id]; const a = SES.ans[id] || {}; const good = q.o.find(o => o.ok); return `<details style="border-top:2px dashed rgba(0,0,0,.12);padding:8px 0"><summary class="small"><b>${esc(q.est==='mm' ? (q.c||'').slice(0,90)+'…' : q.p)}</b></summary>${q.c?`<div class="caso small">${esc(q.c)}${q.est==='mm'?' '+esc(q.p)+'…':''}</div>`:''}<div class="small"><b>Tu respuesta:</b> ${a.sel!=null?esc(q.o[a.sel].t):'sin responder'}</div><div class="small" style="margin-top:6px"><b>Correcta:</b> ${esc(good.t)}</div><ul class="small revopts">${q.o.map((o,k) => `<li class="${o.ok?'ok':k===a.sel?'bad':''}"><b>${o.ok?'✔ ':k===a.sel?'✘ Tu respuesta: ':'· '}</b>${esc(o.t)}<br><i>${esc(o.fb||'')}</i></li>`).join('')}</ul>${fundHtml(q)}</details>`; }).join('') || '<p class="muted">Nada que revisar.</p>'}</div>
   <div class="grid2"><button class="btn yel" data-act="retryWrong" ${wrong.length?'':'disabled'}>Repetir falladas</button><button class="btn pri" data-go="practica">Nueva práctica</button></div>`;
 };
 

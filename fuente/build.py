@@ -12,6 +12,10 @@ qs = [q for p in packs for q in p['qs']]
 cards = [c for p in packs for c in p['cards']]
 LIBIDS = {l['id'] for l in base.LIB}
 from balance import B
+import ex_f1, ex_f2a, ex_f2b, ex_f3
+EX = {**ex_f1.EX, **ex_f2a.EX, **ex_f2b.EX, **ex_f3.EX}
+for q in qs: q['ex'] = EX.get(q['id'], '').strip()
+assert not set(EX) - {q['id'] for q in qs}, set(EX) - {q['id'] for q in qs}
 for q in qs:
     for i, t in B.get(q['id'], {}).items(): q['o'][i]['t'] = t
 assert not set(B) - {q['id'] for q in qs}, set(B) - {q['id'] for q in qs}
@@ -36,6 +40,7 @@ for q in qs:
     if len(q['o']) != 4: err.append('opciones != 4 en ' + q['id'])
     if sum(o['ok'] for o in q['o']) != 1: err.append('correctas != 1 en ' + q['id'])
     if any(not o['fb'] for o in q['o']): err.append('opción sin explicación en ' + q['id'])
+    if len(q.get('ex', '')) < 400: err.append('explicación ampliada corta o ausente en ' + q['id'])
     if q['m'] not in MIDS: err.append('módulo inexistente ' + q['id'])
     if q.get('lib') and q['lib'] not in LIBIDS: err.append('lib inexistente ' + q['id'] + ' ' + q['lib'])
     if q['p'].endswith('…') or q['p'].endswith('...'): err.append('enunciado con puntos suspensivos ' + q['id'])
@@ -58,6 +63,7 @@ shortest = [q['id'] for q in qs if len(q['o'][0]['t']) == min(len(o['t']) for o 
 print(f'módulos {len(mods)} · lecciones {sum(len(m["micro"]) for m in mods)} · casos {len(qs)} · fichas {len(cards)} · normas {len(base.LIB)} · lecturas {len(ensayos.ENSAYOS)}')
 print(f'correcta más larga en {len(longest)}/{len(qs)} ({100*len(longest)//len(qs)} %) · más corta en {len(shortest)}')
 print('por módulo:', dict(Counter(q['m'] for q in qs)))
+print('explicación ampliada: promedio', sum(len(q['ex'].split()) for q in qs)//len(qs), 'palabras · mínima', min(len(q['ex'].split()) for q in qs))
 print('comportamentales:', sum(q['k'] == 'comp' for q in qs), '· sin norma verificada (v=False):', sum(not q['v'] for q in qs))
 if '--largas' in sys.argv: print('largas:', longest)
 

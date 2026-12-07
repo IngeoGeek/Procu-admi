@@ -6,13 +6,14 @@ App de estudio sin internet (PWA) y plan completo para el concurso de la **Procu
 - **Plan de estudio:** [PLAN.md](PLAN.md) (también dentro de la app: Estudiar → «Ver el plan completo»).
 - **Respaldo en un solo archivo:** `descargas/estudio-pgn-243-un-solo-archivo.html` (se abre directo en el navegador, sin instalar nada).
 
-## Qué trae (versión 1.0, 7 de diciembre de 2026)
+## Qué trae (versión 1.1, 7 de diciembre de 2026)
 
 | Contenido | Cantidad |
 |---|---|
 | Módulos secuenciales (3 fases) | 14 |
 | Microlecciones con mapa conceptual | 35 |
 | Casos en formato examen (caso + enunciado incompleto + 4 opciones, con explicación de cada opción) | 148 |
+| Explicaciones ampliadas (la regla, su interpretación, aplicación al caso y trampas; en ofimática, paso a paso con menús y fórmulas) | 148, de 131 palabras en promedio |
 | Fichas de repaso espaciado (SM-2) | 117 |
 | Lecturas con casos resueltos | 6 |
 | Normas en la biblioteca, con artículos y enlaces | 18 |
