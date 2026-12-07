@@ -1,0 +1,59 @@
+# Procu-admi · Estudio PGN, Auxiliar Administrativo 5AM-09
+
+App de estudio sin internet (PWA) y plan completo para el concurso de la **Procuraduría General de la Nación**, **Convocatoria 243-2026** (Resolución 076 de 2026), cargo **Auxiliar Administrativo 5AM-09**, nivel administrativo.
+
+- **App:** https://ingeogeek.github.io/Procu-admi/ · ábrala en Chrome del celular y use «Instalar app». La primera vez necesita señal; después funciona sin internet.
+- **Plan de estudio:** [PLAN.md](PLAN.md) (también dentro de la app: Estudiar → «Ver el plan completo»).
+- **Respaldo en un solo archivo:** `descargas/estudio-pgn-243-un-solo-archivo.html` (se abre directo en el navegador, sin instalar nada).
+
+## Qué trae (versión 1.0, 7 de diciembre de 2026)
+
+| Contenido | Cantidad |
+|---|---|
+| Módulos secuenciales (3 fases) | 14 |
+| Microlecciones con mapa conceptual | 35 |
+| Casos en formato examen (caso + enunciado incompleto + 4 opciones, con explicación de cada opción) | 148 |
+| Fichas de repaso espaciado (SM-2) | 117 |
+| Lecturas con casos resueltos | 6 |
+| Normas en la biblioteca, con artículos y enlaces | 18 |
+
+La opción correcta es la más larga solo en el 35 % de los casos, y las opciones se barajan al mostrarlas.
+
+## Los 14 módulos
+
+| Fase | Módulo |
+|---|---|
+| 1 · La entidad y el Estado | M01 ¿Qué hace la Procuraduría? · M02 Estructura y organización de la PGN · M03 Estado, función pública e integridad · M04 Deberes del servidor y régimen disciplinario |
+| 2 · El trabajo del auxiliar | M05 Gestión documental I · M06 Gestión documental II · M07 Atención al usuario y derecho de petición · M08 Expedir copias y proteger la información · M09 Documentos de oficina · M10 Herramientas ofimáticas · M11 Inventarios y almacén · M12 Control de asuntos, términos y soportes |
+| 3 · Gestión y competencias | M13 Sistemas de gestión: MIPG, calidad y control interno · M14 Competencias comportamentales de la PGN |
+
+## Instalar en el celular
+
+1. Abra el enlace en **Chrome** con señal o wifi.
+2. Menú ⋮ → **«Instalar app»** (o «Agregar a pantalla principal»).
+3. Abra la app una vez desde el ícono.
+4. El avance queda en el teléfono. Antes de cambiar de celular: **Más → Importar y exportar → Descargar copia**.
+
+## Estructura del repositorio
+
+| Carpeta o archivo | Qué es |
+|---|---|
+| `index.html`, `sw.js`, `manifest.webmanifest`, `icons/` | La app publicada |
+| `descargas/` | Respaldo en un solo archivo |
+| `PLAN.md` | Plan de estudio completo |
+| `fuente/` | Código fuente: `build.py`, `content/` (módulos, casos, fichas, lecturas y plan en Python y Markdown), `src/` (plantilla, motor JS, estilos y service worker) |
+
+## Reconstruir la app
+
+```
+cd fuente
+npm install            # fuentes tipográficas (@fontsource)
+python3 build.py       # requiere Python 3 y Pillow
+cp -r dist/. ..        # publicar en la raíz
+```
+
+Los casos se escriben en `fuente/content/` con el constructor `MQ` (`_h.py`). Los identificadores de las preguntas no se cambian una vez publicados, porque el progreso se guarda por identificador.
+
+## Fuentes
+
+Normas verificadas en fuentes oficiales (Gestor Normativo de Función Pública, normograma de la Procuraduría y de la Cancillería, Archivo General de la Nación). Pendiente de confirmar con la guía de orientación de la Universidad de Antioquia: número de preguntas, duración y formato exacto de la prueba.

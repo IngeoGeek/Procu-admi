@@ -1,0 +1,161 @@
+# -*- coding: utf-8 -*-
+"""Lecturas con casos resueltos paso a paso (pestaña Leer)."""
+
+GRUPOS = [
+ ('metodo', 'Método y examen', []),
+ ('f1', 'Fase 1 · La entidad y el Estado', ['M01', 'M02', 'M03', 'M04']),
+ ('f2', 'Fase 2 · El trabajo del auxiliar', ['M05', 'M06', 'M07', 'M08', 'M09', 'M10', 'M11', 'M12']),
+ ('f3', 'Fase 3 · Gestión y competencias', ['M13', 'M14']),
+]
+
+def E(id, g, t, mods, min_, md):
+    return {'id': id, 'g': g, 't': t, 'mods': mods, 'min': min_, 'md': md.strip()}
+
+ENSAYOS = [
+E('E00', 'metodo', 'Cómo resolver un caso del examen (V-N-C-D)', ['M14', 'M07'], 6, '''
+El examen no pregunta definiciones sueltas: lo pone en la silla del auxiliar y le pide decidir. Cada caso termina en una frase incompleta y cuatro opciones la completan. Tres suenan razonables; solo una aplica la regla a los hechos.
+
+## El método V-N-C-D («Ve, Nota el Caso y Descarta»)
+
+1. **Verbo.** Lea primero la frase final: «lo que corresponde es…», «el término vence…», «el documento indicado es…». Le dice si le piden un paso, un plazo, una competencia o un juicio.
+2. **Norma.** ¿Qué regla gobierna? Petición (Ley 1755), archivo (Ley 594 y Acuerdo 001 de 2024), deberes (Ley 1952), MIPG, procedimiento de almacén.
+3. **Caso.** Subraye los hechos que deciden: tipo de petición, fecha, si es verbal o escrita, si hay reserva, quién es competente. El municipio o la profesión del usuario casi nunca deciden.
+4. **Descarte.** Elimine las trampas.
+
+## Las siete trampas
+
+- **El atajo:** resuelve rápido saltándose un paso («archivarla de una vez», «firmar por el supervisor»).
+- **La competencia ajena:** la actuación es buena, pero le toca a otro (Fiscalía, Contraloría, el abogado sustanciador).
+- **Cierta pero no responde:** dice algo verdadero que no contesta lo preguntado.
+- **La razón legal falsa:** inventa una regla con apariencia jurídica.
+- **La norma vieja:** aplica una regla que cambió (por ejemplo, el Acuerdo 060 de 2001, hoy derogado).
+- **La extralimitación o la inacción:** decide lo que no le toca o espera sin hacer nada.
+- **La silla equivocada:** le resuelve el problema al usuario a costa del procedimiento (poner «fecha de ayer» al radicado).
+
+## Caso resuelto
+
+*Un ciudadano pide en la ventanilla que le reciban verbalmente una queja contra un rector. El auxiliar debe…*
+
+- **Verbo:** qué debe hacer.
+- **Norma:** Ley 1755, art. 15, y Decreto 1166 de 2016: las peticiones verbales se reciben con constancia.
+- **Caso:** es verbal, el ciudadano no sabe escribir bien, la PGN es competente.
+- **Descarte:** «tráigala por escrito» es un obstáculo prohibido; «la tendremos en cuenta» sin constancia es inacción. Correcta: recibir, dejar constancia y radicar.
+
+> Para recordarlo: lea la frase final primero, busque la regla, subraye los hechos que la activan y elija desde la silla de la Procuraduría.
+'''),
+E('E01', 'f1', 'La Procuraduría contada en siete minutos', ['M01', 'M02'], 7, '''
+Imagine que el Estado es un edificio con tres pisos: el **Congreso** hace las reglas, el **Gobierno** las ejecuta y los **jueces** resuelven los conflictos. Al lado del edificio hay unas oficinas que no pertenecen a ningún piso y que vigilan a todos: son los **órganos de control**. Una de ellas es la **Procuraduría General de la Nación**.
+
+## Qué es
+
+La PGN es el máximo organismo del **Ministerio Público**. La dirige el **Procurador General**, a quien elige el **Senado** de una terna (Presidente, Corte Suprema y Consejo de Estado) para **cuatro años**. Hoy es **Gregorio Eljach Pacheco** (2025-2029). Tiene autonomía administrativa, financiera y presupuestal.
+
+## Qué hace, en tres verbos
+
+- **Previene.** Vigila la gestión pública y advierte antes de que algo salga mal: un municipio sin transporte escolar contratado, un hospital sin medicamentos.
+- **Interviene.** Actúa dentro de procesos judiciales y administrativos para defender el orden jurídico, el patrimonio público y los derechos fundamentales: un procurador judicial en un proceso de familia o penal.
+- **Disciplina.** Investiga y sanciona a los servidores públicos que faltan a sus deberes, incluidos los de elección popular.
+
+## Cómo está organizada
+
+En **Bogotá** está el nivel central: el Despacho, la Viceprocuraduría, la Sala Disciplinaria, las procuradurías delegadas (preventivas, de instrucción, de juzgamiento y de intervención) y la **Secretaría General** con sus divisiones de apoyo: Administrativa, Financiera, Gestión Humana y Registro de Sanciones, entre otras. En las regiones hay procuradurías **regionales, distritales y provinciales**.
+
+Desde la Ley 2094 de 2021, **quien instruye no juzga**: una procuraduría de instrucción investiga y, si hay mérito, formula cargos; otra, de juzgamiento, decide.
+
+## Dónde estaría usted
+
+Su OPEC tiene 28 cargos: en divisiones de la Secretaría General, la Oficina de Prensa, dos delegadas de instrucción en Bogotá y muchas procuradurías regionales y provinciales de instrucción (Santander incluida). En casi todas, su trabajo diario será **radicar, organizar expedientes, controlar términos, atender usuarios, expedir copias y llevar el inventario**.
+
+## Lo que no hace
+
+No investiga delitos (Fiscalía), no hace control fiscal (Contraloría) y no es juez. Si le llega algo de otra entidad, se **radica y se remite**.
+
+> Para recordarlo: PGN = órgano de control que previene, interviene y disciplina. Senado elige, de terna, por cuatro años.
+'''),
+E('E02', 'f2', 'Un día en la ventanilla: cinco escritos, cinco decisiones', ['M06', 'M07', 'M08'], 8, '''
+Lunes, 8:00 a. m., Procuraduría Provincial de Tunja. Llegan cinco escritos. Así se resuelven.
+
+## 1. La queja contra un concejal, por escrito y con anexos incompletos
+
+Anuncia «tres fotografías» pero trae dos. **Se radica** con número consecutivo, fecha y hora, y se deja **constancia** de que llegaron dos (CPACA, art. 9: no se rechaza por anexos). Se distribuye a la dependencia de instrucción y se anota en el tablero.
+
+## 2. Un correo que llegó al buzón personal institucional de un abogado
+
+El abogado lo reenvía a la ventanilla. **Se radica** como cualquier comunicación (Acuerdo 001 de 2024, art. 4.2.6). La fecha es la de recibo en la entidad, no la del reenvío interno, para no perjudicar al ciudadano.
+
+## 3. Una petición para que arreglen un hueco en la vía
+
+No es competencia de la PGN. **Se radica** y se **remite** a la alcaldía **dentro de 5 días**, con copia al peticionario (Ley 1755, art. 21).
+
+## 4. Un escrito sin firma ni nombre que denuncia a un hospital
+
+Es **anónimo**, pero **se radica y se atiende** (Acuerdo 001 de 2024, art. 4.2.6, par. 2). Si trae medios de prueba, sigue el trámite de la queja.
+
+## 5. Un periodista que pide «todo el expediente» de un alcalde
+
+El proceso no tiene pliego de cargos: la actuación es **reservada** (Ley 1952, art. 115). Se radica la petición y se responde **por escrito y motivada**, citando la norma de la reserva (Ley 1755, art. 25), en el término de 10 días para documentos.
+
+## El hilo común
+
+En los cinco casos hubo **radicación**. Nunca se niega recibir: lo que cambia es el **trámite** (distribuir, remitir, reservar). Esa es la idea que más se pregunta.
+
+> Para recordarlo: primero se radica; después se decide si se tramita, se remite o se reserva.
+'''),
+E('E03', 'f2', 'Organizar un expediente disciplinario paso a paso', ['M05', 'M06'], 6, '''
+La Procuraduría Regional de Instrucción de Santander le entrega una pila de 230 hojas sueltas del proceso contra un inspector de policía. Así se organiza.
+
+1. **Clasificar.** Separe lo que no es del proceso (oficios de papelería, una circular general). Cada cosa va a su serie según el Cuadro de Clasificación Documental. Lo del proceso forma **un solo expediente** (Acuerdo 001 de 2024, art. 4.3.1.7).
+2. **Ordenar.** Ponga los documentos en el **orden en que se produjeron**: queja, auto de indagación, oficios, declaraciones, informes… El más antiguo, primero (orden original).
+3. **Depurar.** Retire duplicados exactos, hojas en blanco y ganchos metálicos según el procedimiento. No retire originales ni documentos firmados.
+4. **Foliar.** Del 1 al 230, consecutivo, en la esquina superior derecha de la cara recta, con lápiz de mina negra. Si se equivoca, línea oblicua y refolia desde el error.
+5. **Dividir en carpetas.** Con unos 200 folios por carpeta: la carpeta 1 va del 1 al 200 y la carpeta 2 del 201 al 230. La segunda **continúa** la numeración.
+6. **Hoja de control.** Si el expediente es complejo, diligénciela: no se folia y se firma al cierre.
+7. **Rotular e inventariar.** Identifique las carpetas (dependencia, serie, número del proceso, fechas extremas, carpeta 1 de 2) y regístrelas en el **FUID**.
+8. **Custodiar.** El expediente es **reservado** hasta el pliego de cargos o el archivo. Se presta solo con registro y se revisa al devolver.
+
+> Para recordarlo: clasificar, ordenar, foliar, rotular, inventariar y custodiar.
+'''),
+E('E04', 'f3', 'MIPG para quien nunca lo entendió', ['M13'], 8, '''
+Si MIPG le parece un enredo, piense en una **empresa de buses**.
+
+- Antes de salir, la empresa decide **a dónde va y con qué recursos** → eso es **direccionamiento estratégico y planeación**.
+- Necesita **conductores** capacitados y honestos → **talento humano** (y el código de integridad).
+- Hace el recorrido, vende tiquetes, atiende pasajeros → **gestión con valores para resultados** (incluye el **servicio al ciudadano**).
+- Al final del día revisa si llegó a tiempo y cuántos pasajeros llevó → **evaluación de resultados**.
+- Lleva los **papeles** del bus, las planillas y la información que da a los pasajeros → **información y comunicación** (aquí van la **gestión documental** y la **transparencia**).
+- Aprende de los recorridos para hacerlo mejor → **gestión del conocimiento y la innovación**.
+- Y alguien verifica que todo lo anterior funcione → **control interno**.
+
+Esas son las **siete dimensiones** del MIPG. Dentro de ellas hay **19 políticas** (planeación, presupuesto, talento humano, integridad, transparencia, procesos, servicio al ciudadano, participación, trámites, gestión documental, gobierno digital, seguridad digital, defensa jurídica, conocimiento, control interno, seguimiento y evaluación, mejora normativa, información estadística y compras públicas).
+
+## Tres ideas que bastan para el examen
+
+1. **MIPG no es un certificado.** Es un **marco de referencia** para gestionar (Decreto 1499 de 2017). Se mide con el **FURAG**. La PGN tiene su versión: el **MIPGN** (Resolución 124 de 2020).
+2. **Ubique la tarea en su dimensión.** Archivar → dimensión 5. Atender en ventanilla → dimensión 3. Código de integridad → dimensión 1.
+3. **El control lo hacen todos.** Usted, al firmar la planilla de préstamo o al radicar con fecha y hora, es la **primera línea de defensa**. La Oficina de Control Interno es la **tercera**: evalúa, no ejecuta.
+
+## Caso resuelto
+
+*En una auditoría se encuentra que varias peticiones se radicaron sin hora. Además de completar los registros, la dependencia debe…*
+
+- Completar los registros es la **corrección**.
+- Lo que falta es la **acción correctiva**: averiguar por qué pasó (¿el sistema permite dejar la hora en blanco?) y eliminar esa causa.
+- La trampa sería «inventar la hora aproximada»: es falsear información.
+
+> Para recordarlo: siete dimensiones como una empresa de buses; usted es primera línea; MIPG se mide, no se certifica.
+'''),
+E('E05', 'f2', 'La toma física sin sustos', ['M11'], 5, '''
+Es fin de año y le piden verificar el inventario de la Procuraduría Regional de Boyacá.
+
+1. **Prepárese.** Imprima o descargue el inventario de la dependencia por responsable: placa, descripción, ubicación y responsable.
+2. **Cuente uno a uno.** Compare cada placa con lo que ve. Marque: encontrado, no encontrado, en otro sitio, dañado.
+3. **Resuelva lo fácil en el momento.** Si un bien está en otra oficina, confirme quién lo usa y tramite el **traslado** formal.
+4. **Informe lo difícil por escrito.** Si falta un bien, se reporta de inmediato al jefe y al almacén. Si aparece un bien sin registro, también.
+5. **No haga lo prohibido.** No reponga con su dinero, no «dé de baja» para cuadrar, no quite placas, no bote equipos dañados.
+6. **Cierre.** Firme el acta de la toma física con los hallazgos y entregue copia.
+
+**La norma detrás:** Ley 1952, art. 38: usar los bienes solo para su fin (num. 5), salvaguardarlos (num. 22) y responder por su conservación y rendir cuenta (num. 23).
+
+> Para recordarlo: contar, comparar, trasladar lo movido, reportar lo que falta o sobra, y firmar el acta.
+'''),
+]
