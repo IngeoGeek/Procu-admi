@@ -742,16 +742,32 @@ VIEWS.audio = () => {
   <div class="card"><h3>Audioclases por módulo</h3>${MODS.map(m => m.audio ? `<div class="between" style="padding:6px 0"><span class="small"><b>${esc(m.n)}.</b> ${esc(m.audio.t)}</span><span class="row"><button class="btn sm" data-act="playMod" data-m="${m.id}">▶ Escuchar</button><button class="btn sm ghost" data-go="guion-${m.id}">Leer</button></span></div>` : '').join('')}
     <button class="btn yel full" style="margin-top:8px" data-act="playAll">Modo radio: todas en cola</button></div>
   ${podHtml()}
-  <div class="card"><h3>Mis audios</h3><p class="small muted">Carga audios propios (por ejemplo, los resúmenes de NotebookLM). Quedan guardados en el teléfono.</p>
-    <input type="file" id="audFile" accept="audio/*" multiple>
-    <div id="myAud">${S.audios.map(a => `<div class="between" style="padding:6px 0"><span class="small">${esc(a.name)}</span><span class="row"><button class="btn sm" data-act="playBlob" data-id="${a.id}">▶</button><button class="btn sm ghost" data-act="delBlob" data-id="${a.id}">✕</button></span></div>`).join('')}</div>
-    <audio id="player" controls style="width:100%;margin-top:8px" class="${S.audios.length?'':'hide'}"></audio></div>`;
+  <div class="card"><h3>Mis audios</h3><p class="small muted">Cargue sus propios audios (por ejemplo, los pódcast de sus cursos o los resúmenes de NotebookLM). Se guardan en el teléfono y suenan sin internet. Puede seleccionar varios archivos a la vez; se ordenan por nombre, la app recuerda en qué minuto quedó cada uno y al terminar sigue con el siguiente.</p>
+    <input type="file" id="audFile" accept="audio/*,.m4a,.mp3,.ogg,.opus,.wav" multiple>
+    ${S.audios.length ? `<p class="tiny muted">${S.audios.length} audios · ${S.audios.filter(a => a.done).length} escuchados${S.audios.some(a => a.size) ? ' · ' + Math.round(S.audios.reduce((t, a) => t + (a.size||0), 0) / 1048576) + ' MB' : ''}</p>` : ''}
+    <div id="myAud">${audSorted().map(a => `<div class="between" style="padding:6px 0;${a.id===AudBlob.cur?'font-weight:700':''}"><span class="small">${a.done?'✓ ':''}${esc(a.name)}${a.pos && !a.done ? ` <span class="tiny muted">(${fmtT(a.pos)})</span>` : ''}</span><span class="row"><button class="btn sm" data-act="playBlob" data-id="${a.id}">▶</button><button class="btn sm ghost" data-act="delBlob" data-id="${a.id}">✕</button></span></div>`).join('')}</div>
+    <audio id="player" controls style="width:100%;margin-top:8px" class="${S.audios.length?'':'hide'}"></audio>
+    ${S.audios.length ? `<label class="f">Velocidad de mis audios</label><select id="audRate">${[0.8,1,1.25,1.5,1.75,2].map(v => `<option value="${v}" ${(+S.settings.audRate||1)===v?'selected':''}>${v}×</option>`).join('')}</select>` : ''}</div>`;
 };
 AFTER.audio = () => {
   const r = $('#rate'); if(r) r.addEventListener('input', () => { S.settings.rate = +r.value; $('#rateV').textContent = r.value; save('settings'); });
   const v = $('#voice'); if(v) v.addEventListener('change', () => { S.settings.voice = v.value; save('settings'); });
-  const f = $('#audFile'); if(f) f.addEventListener('change', async () => { for(const file of f.files){ const id = 'a'+now()+Math.random().toString(36).slice(2,6); await Store.set('aud:'+id, file, 'blobs'); S.audios.push({ id, name:file.name }); } save('audios'); render(); toast('Audio guardado.'); });
+  const f = $('#audFile'); if(f) f.addEventListener('change', async () => { const fs = [...f.files]; let k = 0, err = 0; for(const file of fs){ k++; toast(`Guardando ${k} de ${fs.length}…`); try{ const id = 'a'+now()+Math.random().toString(36).slice(2,6); await Store.set('aud:'+id, file, 'blobs'); S.audios.push({ id, name:file.name, size:file.size }); save('audios'); }catch(e){ err++; } } render(); toast(err ? `Se guardaron ${fs.length-err}; ${err} no cupieron en el teléfono.` : (fs.length > 1 ? `${fs.length} audios guardados.` : 'Audio guardado.')); });
+  const ar = $('#audRate'); if(ar) ar.addEventListener('change', () => { S.settings.audRate = +ar.value; save('settings'); const p = $('#player'); if(p) p.playbackRate = +ar.value; });
+  if(AudBlob.cur && AudBlob.url){ const p = $('#player'); if(p){ p.classList.remove('hide'); audWire(p); p.src = AudBlob.url; const a = S.audios.find(x => x.id === AudBlob.cur); p.addEventListener('loadedmetadata', () => { if(a && a.pos) p.currentTime = a.pos; p.playbackRate = +S.settings.audRate || 1; }, { once:true }); } }
 };
+/* ---------- mis audios: lista ordenada, posición guardada y reproducción en cadena ---------- */
+const AudBlob = { cur:'', url:'' };
+function fmtT(t){ t = Math.floor(t||0); return Math.floor(t/60) + ':' + String(t%60).padStart(2,'0'); }
+function audSorted(){ return [...S.audios].sort((a, b) => a.name.localeCompare(b.name, 'es', { numeric:true })); }
+function audWire(p){ if(p.dataset.wired) return; p.dataset.wired = '1'; let last = 0;
+  p.addEventListener('timeupdate', () => { const a = S.audios.find(x => x.id === AudBlob.cur); if(!a) return; a.pos = p.currentTime; if(Date.now() - last > 5000){ last = Date.now(); save('audios'); } });
+  p.addEventListener('pause', () => save('audios'));
+  p.addEventListener('ended', () => { const a = S.audios.find(x => x.id === AudBlob.cur); if(a){ a.done = true; a.pos = 0; save('audios'); } const L = audSorted(); const i = L.findIndex(x => x.id === AudBlob.cur); if(i >= 0 && i < L.length - 1) audPlay(L[i+1].id); else render(); }); }
+async function audPlay(id){ const b = await Store.get('aud:'+id, 'blobs'); if(!b){ toast('No se encontró el audio en el teléfono.'); return; }
+  if(AudBlob.url) try{ URL.revokeObjectURL(AudBlob.url); }catch(e){}
+  AudBlob.cur = id; AudBlob.url = URL.createObjectURL(b); const a = S.audios.find(x => x.id === id); if(a && a.done){ a.done = false; a.pos = 0; }
+  render(); const p = $('#player'); if(p){ p.play().catch(()=>{}); } }
 /* ---------- pódcast (archivos en /audio, guardables sin conexión) ---------- */
 const PODS = DATA.podcasts || [];
 const PODOK = location.protocol === 'https:' || location.hostname === 'localhost';
@@ -960,8 +976,8 @@ const ACT = {
   audToggle: () => { if(Audio_.playing){ Audio_.playing = false; speechSynthesis.cancel(); updAudioUI(); render(); } else { Audio_.playing = true; speakNext(); render(); } },
   audStop: () => { stopSpeak(); Audio_.title = ''; render(); },
   audBack: () => { Audio_.idx = Math.max(0, Audio_.idx - 3); speechSynthesis.cancel(); setTimeout(() => { if(Audio_.playing) speakNext(); }, 120); },
-  playBlob: async d => { const b = await Store.get('aud:'+d.id, 'blobs'); const p = $('#player'); if(b && p){ p.classList.remove('hide'); p.src = URL.createObjectURL(b); p.play().catch(()=>{}); } },
-  delBlob: async d => { await Store.del('aud:'+d.id, 'blobs'); S.audios = S.audios.filter(a => a.id !== d.id); save('audios'); render(); },
+  playBlob: d => audPlay(d.id),
+  delBlob: async d => { await Store.del('aud:'+d.id, 'blobs'); S.audios = S.audios.filter(a => a.id !== d.id); if(AudBlob.cur === d.id){ AudBlob.cur = ''; AudBlob.url = ''; } save('audios'); render(); },
   pyStart: d => { let ids; if(d.s === '?') ids = shuffle(PYR.map(p => p.id)).slice(0, 10); else if(d.s === '*') ids = pyOrder(PYR); else { const ps = PYR.filter(p => p.s === d.s); ids = pyOrder(ps); if(!ids.length) ids = ps.map(p => p.id); } if(!ids.length){ toast('No quedan pendientes. Use «10 al azar» para repasar.'); return; } PY = { list: ids, i:0, show:false }; go('pyr'); render(); },
   pyShow: () => { if(!PY) return; PY.show = true; render(); },
   pyGrade: d => { const id = PY.list[PY.i], k = +d.k; const prev = S.pyr[id] || { n:0 }; S.pyr[id] = { k, n: prev.n + 1, d: today() }; save('pyr'); addXP(k ? 2 : 1, 'pyr'); if(!k && PY.list.indexOf(id, PY.i + 1) < 0) PY.list.push(id); PY.i++; PY.show = false; if(PY.i >= PY.list.length){ PY = null; toast('Repaso terminado.'); } render(); },
