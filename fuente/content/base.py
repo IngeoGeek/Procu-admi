@@ -14,7 +14,7 @@ FUN = [
  "Desempeñar las demás funciones asignadas acordes con el nivel, tipo, grado y propósito del cargo."]
 
 META = {
- "version": "1.1 · 7 dic 2026",
+ "version": "1.2 · 8 dic 2026",
  "titulo": "Estudio PGN · Auxiliar Administrativo 5AM-09",
  "opecs": [
   {"id": "243", "nombre": "Auxiliar Administrativo 5AM-09 · Convocatoria 243-2026 (nivel administrativo)",
@@ -163,6 +163,36 @@ LIB = [
  LB("GTC185", "GTC 185 de 2009 (ICONTEC)", "Documentación organizacional: cartas, memorandos, circulares y otros", "ICONTEC (norma técnica de pago)", "",
    [("Qué es", "Guía técnica colombiana ratificada el 30 de septiembre de 2009 que fija el estilo y la presentación de los documentos de las organizaciones (cartas u oficios, memorandos, circulares, actas, informes)."),
     ("Ojo", "Cada entidad adapta sus plantillas: en la PGN mandan los formatos de su Sistema de Gestión.")]),
+
+ LB("L489", "Ley 489 de 1998", "Organización y funcionamiento de las entidades del orden nacional", "Función Pública · Gestor Normativo", "https://www.funcionpublica.gov.co/eva/gestornormativo/norma_pdf.php?i=186",
+   [("Art. 7", "Descentralización administrativa: competencias en entidades con personería jurídica propia."),
+    ("Art. 8", "Desconcentración: radicación de competencias y funciones en dependencias ubicadas fuera de la sede principal, sin perjuicio de las potestades del jefe."),
+    ("Art. 9", "Delegación: las autoridades pueden transferir, mediante acto de delegación, el ejercicio de funciones a sus colaboradores (niveles directivo y asesor) o a otras autoridades."),
+    ("Art. 10", "El acto de delegación siempre es escrito y determina la autoridad delegataria y las funciones o asuntos que se transfieren."),
+    ("Art. 11", "No se delegan: la expedición de reglamentos de carácter general (salvo autorización legal), las funciones recibidas por delegación y las indelegables por naturaleza o mandato."),
+    ("Art. 12", "La delegación exime de responsabilidad al delegante, que corresponde al delegatario; el delegante puede reasumir la competencia y revisar los actos (C-372 de 2002: conserva deber de vigilancia).")]),
+ LB("L87", "Ley 87 de 1993", "Control interno en las entidades del Estado", "Función Pública · Gestor Normativo", "https://apps.procuraduria.gov.co/guia/gd_734/docs/l0087_93.html",
+   [("Art. 1", "El control interno es el sistema integrado por la organización y el conjunto de planes, métodos, principios, normas, procedimientos y mecanismos de verificación y evaluación."),
+    ("Art. 9", "La oficina de control interno es un componente de nivel directivo encargado de medir y evaluar la eficiencia, eficacia y economía de los demás controles, y de asesorar a la dirección en los correctivos.")]),
+ LB("GRIESGO", "Guía para la administración del riesgo y el diseño de controles en entidades públicas, versión 6 (Función Pública, noviembre de 2022)", "Riesgos y valoración de controles", "Función Pública", "https://www1.funcionpublica.gov.co/documents/28587410/34299967/Guia_administracion_riesgos_capitulo_riesgo_fiscal.pdf",
+   [("Tipos de control", "Preventivo (actúa antes, sobre la causa), detectivo (detecta durante) y correctivo (actúa después, sobre el impacto)."),
+    ("Valoración", "Los controles preventivos y detectivos reducen la probabilidad; los correctivos, el impacto. El preventivo recibe mayor peso y el correctivo el menor.")]),
+ LB("D2591", "Decreto 2591 de 1991", "Acción de tutela", "Función Pública · Gestor Normativo", "https://www.funcionpublica.gov.co/eva/gestornormativo/norma_pdf.php?i=5304",
+   [("CP, art. 86", "Tutela para derechos fundamentales; entre la solicitud y la resolución no pueden pasar más de 10 días; procede solo si no hay otro medio de defensa, salvo como mecanismo transitorio."),
+    ("Art. 8", "Como mecanismo transitorio, el afectado debe ejercer la acción ordinaria en un término máximo de 4 meses desde el fallo; si no, cesan sus efectos.")]),
+ LB("L2080", "Ley 2080 de 2021", "Reforma del CPACA", "Función Pública · Gestor Normativo", "https://funcionpublica.gov.co/eva/gestornormativo/norma.php?i=156590",
+   [("Art. 10 (art. 56 CPACA)", "Notificación electrónica si el administrado aceptó ese medio; queda surtida desde la fecha y hora en que accede al acto, que la administración certifica.")]),
+ LB("L1474", "Ley 1474 de 2011 (Estatuto Anticorrupción)", "Atención de quejas, sugerencias y reclamos", "Función Pública · Gestor Normativo", "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=43292",
+   [("Art. 76", "Toda entidad pública debe tener al menos una dependencia que reciba, tramite y resuelva las quejas, sugerencias y reclamos, y un enlace en su página web para recibirlos.")]),
+ LB("L1618", "Ley Estatutaria 1618 de 2013", "Derechos de las personas con discapacidad", "Función Pública · Gestor Normativo", "https://www.funcionpublica.gov.co/eva/gestornormativo/norma_pdf.php?i=52081",
+   [("Art. 2, num. 5", "Barreras: obstáculos que impiden el ejercicio efectivo de los derechos; pueden ser actitudinales, comunicativas o físicas."),
+    ("Art. 2, par.", "Adopta las definiciones de la Ley 1346 de 2009, entre ellas «ajustes razonables» y «diseño universal».")]),
+ LB("D019", "Decreto Ley 019 de 2012 (antitrámites)", "Supresión de trámites innecesarios", "Función Pública · Gestor Normativo", "https://www.funcionpublica.gov.co/eva/gestornormativo/norma_pdf.php?i=45322",
+   [("Art. 6", "Simplicidad: no exigir más documentos y copias que los estrictamente necesarios; estandarizar los trámites."),
+    ("Art. 7", "Prohibición de exigir declaraciones extrajuicio, salvo que la ley lo ordene."),
+    ("Art. 9", "Prohibido exigir actos, constancias, certificaciones o documentos que ya reposan en la entidad ante la que se tramita la actuación.")]),
+ LB("L1757", "Ley Estatutaria 1757 de 2015", "Participación democrática y rendición de cuentas", "Función Pública · Gestor Normativo", "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=65335",
+   [("Art. 48", "La rendición de cuentas es el proceso por el cual las entidades informan, explican y dan a conocer los resultados de su gestión a la ciudadanía y la someten a diálogo y evaluación; sus elementos son información, diálogo y responsabilidad.")]),
 ]
 
 TERMINOS = """### Derecho de petición (Ley 1755 de 2015) · días hábiles
@@ -175,6 +205,26 @@ TERMINOS = """### Derecho de petición (Ley 1755 de 2015) · días hábiles
 | No es competente (escrita) | Remitir dentro de 5 días, con copia al peticionario |
 | Petición incompleta | Requerir dentro de 10 días; el peticionario tiene 1 mes (+1 si lo pide) |
 | No alcanza el plazo | Avisar antes de vencer; nuevo plazo máximo: el doble del inicial |
+
+### Procedimiento administrativo (CPACA)
+| Situación | Término |
+|---|---|
+| Citación para notificación personal | Dentro de 5 días desde la expedición del acto (art. 68) |
+| Notificación por aviso | Si a los 5 días de la citación no comparece; surtida al finalizar el día siguiente a la entrega (art. 69) |
+| Recursos de reposición y apelación | Dentro de los 10 días siguientes a la notificación (art. 76) |
+| Pruebas en los recursos | Hasta 30 días (art. 79) |
+| Silencio negativo de la petición | 3 meses sin decisión notificada (art. 83) |
+| Silencio negativo del recurso | 2 meses sin decisión (art. 86) |
+| Resolver la solicitud de revocatoria directa | 2 meses (art. 95) |
+| Pérdida de ejecutoriedad por no ejecutar | 5 años desde la firmeza (art. 91) |
+
+### Protección de derechos
+| Mecanismo | Término |
+|---|---|
+| Fallo de tutela | Máximo 10 días desde la solicitud (CP, art. 86) |
+| Tutela transitoria: acción principal | Máximo 4 meses desde el fallo (Decreto 2591, art. 8) |
+| Nulidad y restablecimiento del derecho | 4 meses (CPACA, art. 164) |
+| Reparación directa | 2 años desde el hecho u omisión (CPACA, art. 164) |
 
 ### Concurso PGN (Resolución 076 de 2026)
 | Etapa | Término |
@@ -193,4 +243,4 @@ TERMINOS = """### Derecho de petición (Ley 1755 de 2015) · días hábiles
 | Carpeta | Hasta unos 200 folios (práctica de los instructivos) |
 """
 
-ORDEN = ['M01', 'M02', 'M03', 'M04', 'M05', 'M06', 'M07', 'M08', 'M09', 'M10', 'M11', 'M12', 'M13', 'M14']
+ORDEN = ['M01', 'M02', 'M03', 'M04', 'M05', 'M06', 'M07', 'M08', 'M09', 'M10', 'M11', 'M12', 'M13', 'M14', 'M15', 'M16', 'M17']

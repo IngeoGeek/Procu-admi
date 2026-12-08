@@ -2,7 +2,7 @@
 
 **Convocatoria 243-2026 · Concurso «Mérito Construyendo Excelencia»** · Versión 1.0 del 7 de diciembre de 2026
 
-Este plan organiza todo lo que evalúa la convocatoria en **14 módulos secuenciales**, agrupados en **tres fases**, con un cronograma de **10 semanas** y una etapa de mantenimiento hasta la citación. La app de estudio sigue exactamente este orden: cada módulo tiene microlecciones, mapa conceptual, fichas de repaso espaciado y casos en formato examen.
+Este plan organiza todo lo que evalúa la convocatoria en **17 módulos secuenciales**, agrupados en **cuatro fases**, con un cronograma de **10 semanas** y una etapa de mantenimiento hasta la citación. La app de estudio sigue exactamente este orden: cada módulo tiene microlecciones, mapa conceptual, fichas de repaso espaciado y casos en formato examen.
 
 ## 1. Ficha del concurso
 
@@ -80,7 +80,7 @@ Solo cuenta lo que **se cargó al inscribirse** (art. 30): este puntaje ya está
 
 **Conocimientos esenciales de la OPEC y dónde se estudian:** herramientas ofimáticas (M10) · elaboración de documentos de oficina (M09) · atención al usuario (M07, M08) · manejo de inventarios (M11) · gestión pública y funcionamiento del Estado (M03, M04) · estructura, organización y funciones de la PGN (M01, M02) · sistemas de gestión (M13) · gestión documental (M05, M06).
 
-## 5. La ruta: 14 módulos en orden
+## 5. La ruta: 17 módulos en orden
 
 Estudie los módulos **en este orden**. Cada uno termina cuando su dominio en la app llega a **80 %** (verde). Si un módulo queda en ámbar o rojo, sigue al siguiente, pero vuelve a él en la fase de repaso.
 
@@ -145,6 +145,23 @@ Estudie los módulos **en este orden**. Cada uno termina cuando su dominio en la
 - Objetivo: reconocer las cinco competencias del cargo con su nivel y responder con coherencia la prueba (posible elección forzada).
 - Fuente: Diccionario de Competencias Comportamentales de la PGN; guía de pruebas del concurso 2012-2013.
 
+### Fase 4 · Derecho administrativo y servicio al ciudadano (semana 7)
+
+Fase de refuerzo agregada el 8 de diciembre de 2026 a partir del diagnóstico de sus cuestionarios: los errores se concentraron en organización del Estado, notificaciones, recursos, silencio administrativo, revocatoria directa y control interno. Son temas del conocimiento esencial común «gestión pública y funcionamiento del Estado» y del específico «atención al usuario».
+
+**M15. Organización del Estado, control y protección de derechos** · 3 lecciones · 12 casos · 12 fichas · **tema prioritario**
+- Objetivo: distinguir desconcentración, delegación y descentralización; saber qué hace (y qué no) la oficina de control interno; orientar al ciudadano entre tutela, cumplimiento, acción popular, nulidad y restablecimiento y reparación directa.
+- Norma base: Ley 489 de 1998, arts. 7 a 12; Ley 87 de 1993, art. 9; Decreto 2591 de 1991, art. 8; CPACA, arts. 137, 138, 140, 146 y 164.
+
+**M16. El procedimiento administrativo (CPACA) paso a paso** · 3 lecciones · 14 casos · 13 fichas · **tema prioritario**
+- Objetivo: seguir una actuación desde la petición hasta la firmeza: terceros, notificación personal, por aviso y electrónica, recursos, silencio, revocatoria directa y pérdida de ejecutoriedad.
+- Norma base: Ley 1437 de 2011, arts. 37, 56 (mod. Ley 2080 de 2021), 67 a 72, 74 a 97.
+- Lectura clave: «La vida de una resolución: de la petición a la firmeza».
+
+**M17. Servicio al ciudadano, accesibilidad y trámites** · 3 lecciones · 10 casos · 10 fichas
+- Objetivo: clasificar PQRSD, reconocer barreras y ajustes razonables, aplicar la accesibilidad de la información, no exigir lo que la entidad ya tiene y entender la rendición de cuentas.
+- Norma base: Ley 1474 de 2011, art. 76; Ley 1618 de 2013; Ley 1712 de 2014, art. 8; Decreto Ley 019 de 2012; Ley 1757 de 2015, art. 48.
+
 ## 6. Cronograma de 10 semanas
 
 Disponibilidad de referencia: **2,5 horas entre semana y 4 horas los fines de semana**. Si trabaja en turnos 21x7, en los días de campo haga un bloque de 90 minutos (lección y casos) y oiga las lecturas con la voz del teléfono en los traslados; deje los simulacros largos para los días en casa.
@@ -203,22 +220,26 @@ Disponibilidad de referencia: **2,5 horas entre semana y 4 horas los fines de se
 - [ ] Sáb 16: M14 completo
 - [ ] Dom 17: **Simulacro 5**: 40 casos de todos los módulos, 60 minutos
 
-### Semana 7 · 18 a 24 de enero · Segunda vuelta intercalada
-- [ ] Lun 18: M01 y M02, casos nuevos y fichas
-- [ ] Mar 19: M05 y M06
-- [ ] Mié 20: M07 y M08
-- [ ] Jue 21: M09 y M10
-- [ ] Vie 22: M11, M12 y M13
-- [ ] Sáb 23: **Simulacro 6**: 60 casos, 90 minutos
-- [ ] Dom 24: repasar errores
+### Semana 7 · 18 a 24 de enero · Fase 4: derecho administrativo
+- [ ] Lun 18: M15, lecciones 1 y 2 (delegar, desconcentrar; control interno)
+- [ ] Mar 19: M15, lección 3 (tutela y medios de control) y casos hasta 80 %
+- [ ] Mié 20: M16, lección 1 (notificaciones). Lectura «La vida de una resolución»
+- [ ] Jue 21: M16, lecciones 2 y 3 (recursos, silencio, revocatoria) y casos
+- [ ] Vie 22: M17 completo
+- [ ] Sáb 23: **Simulacro 6**: 60 casos, 90 minutos, con al menos 15 de M15 a M17
+- [ ] Dom 24: repasar errores y fichas de la tabla de términos del CPACA
 
-### Semana 8 · 25 a 31 de enero · Debilidades
-- [ ] Lun 25 a vie 29: cada día, el módulo con menor dominio en Estadísticas: lecciones, casos y fichas hasta pasar 80 %
+### Semana 8 · 25 a 31 de enero · Segunda vuelta y debilidades
+- [ ] Lun 25: M01, M02, M05 y M06: casos nuevos y fichas
+- [ ] Mar 26: M07, M08 y M16 (la ventanilla y el CPACA juntos)
+- [ ] Mié 27: M09, M10 y M11
+- [ ] Jue 28: M12, M13 y M15
+- [ ] Vie 29: el módulo con menor dominio en Estadísticas hasta pasar 80 %
 - [ ] Sáb 30: **Simulacro 7**: 60 casos, 90 minutos
 - [ ] Dom 31: repasar errores
 
 ### Semana 9 · 1 a 7 de febrero · Prioritarios
-- [ ] Lun 1 a vie 5: «Repasar mis errores» (30 casos) y sesión adaptativa (15). Releer M07 y M13
+- [ ] Lun 1 a vie 5: «Repasar mis errores» (30 casos) y sesión adaptativa (15). Releer M07, M13 y M16
 - [ ] Sáb 6: **Simulacro 8**: 80 casos, 2 horas
 - [ ] Dom 7: repasar errores
 

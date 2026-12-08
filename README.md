@@ -6,27 +6,32 @@ App de estudio sin internet (PWA) y plan completo para el concurso de la **Procu
 - **Plan de estudio:** [PLAN.md](PLAN.md) (también dentro de la app: Estudiar → «Ver el plan completo»).
 - **Respaldo en un solo archivo:** `descargas/estudio-pgn-243-un-solo-archivo.html` (se abre directo en el navegador, sin instalar nada).
 
-## Qué trae (versión 1.1, 7 de diciembre de 2026)
+## Qué trae (versión 1.2, 8 de diciembre de 2026)
 
 | Contenido | Cantidad |
 |---|---|
-| Módulos secuenciales (3 fases) | 14 |
-| Microlecciones con mapa conceptual | 35 |
-| Casos en formato examen (caso + enunciado incompleto + 4 opciones, con explicación de cada opción) | 148 |
-| Explicaciones ampliadas (la regla, su interpretación, aplicación al caso y trampas; en ofimática, paso a paso con menús y fórmulas) | 148, de 131 palabras en promedio |
-| Fichas de repaso espaciado (SM-2) | 117 |
-| Lecturas con casos resueltos | 6 |
-| Normas en la biblioteca, con artículos y enlaces | 18 |
+| Módulos secuenciales (4 fases) | 17 |
+| Microlecciones con mapa conceptual | 44 |
+| Casos en formato examen (caso + enunciado incompleto + 4 opciones, con explicación de cada opción) | 184 |
+| Explicaciones ampliadas (la regla, su interpretación, aplicación al caso y trampas; en ofimática, paso a paso con menús y fórmulas) | 184, de 131 palabras en promedio |
+| Fichas de repaso espaciado (SM-2) | 152 |
+| Lecturas con casos resueltos | 7 |
+| Normas en la biblioteca, con artículos y enlaces | 27 |
 
-La opción correcta es la más larga solo en el 35 % de los casos, y las opciones se barajan al mostrarlas.
+La opción correcta es la más larga solo en el 34 % de los casos, y las opciones se barajan al mostrarlas.
 
-## Los 14 módulos
+## Los 17 módulos
 
 | Fase | Módulo |
 |---|---|
 | 1 · La entidad y el Estado | M01 ¿Qué hace la Procuraduría? · M02 Estructura y organización de la PGN · M03 Estado, función pública e integridad · M04 Deberes del servidor y régimen disciplinario |
 | 2 · El trabajo del auxiliar | M05 Gestión documental I · M06 Gestión documental II · M07 Atención al usuario y derecho de petición · M08 Expedir copias y proteger la información · M09 Documentos de oficina · M10 Herramientas ofimáticas · M11 Inventarios y almacén · M12 Control de asuntos, términos y soportes |
 | 3 · Gestión y competencias | M13 Sistemas de gestión: MIPG, calidad y control interno · M14 Competencias comportamentales de la PGN |
+| 4 · Derecho administrativo y servicio al ciudadano (nueva en la v1.2) | M15 Organización del Estado, control y protección de derechos · M16 El procedimiento administrativo (CPACA) paso a paso · M17 Servicio al ciudadano, accesibilidad y trámites |
+
+### Novedades de la versión 1.2
+
+Se agregó la fase 4 para reforzar los temas en los que el aspirante falló en sus cuestionarios de práctica: desconcentración, delegación y descentralización; papel de la oficina de control interno y tipos de control; tutela transitoria y medios de control; notificación electrónica y por aviso; recursos, firmeza, silencio administrativo y revocatoria directa; PQRSD, barreras y ajustes razonables, antitrámites y rendición de cuentas. Los casos y explicaciones son propios y se verificaron en las normas oficiales. También se ampliaron la biblioteca normativa (9 normas nuevas), la tabla de términos (CPACA y protección de derechos) y el cronograma (semanas 7 y 8).
 
 ## Instalar en el celular
 

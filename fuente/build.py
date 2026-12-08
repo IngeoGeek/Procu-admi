@@ -4,16 +4,16 @@ import json, base64, os, re, sys, shutil, hashlib, math
 from collections import Counter
 ROOT = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.join(ROOT, 'content'))
-import base, m_f1, m_f2a, m_f2b, m_f3, ensayos
+import base, m_f1, m_f2a, m_f2b, m_f3, m_f4, ensayos
 
-packs = m_f1.MODS + m_f2a.MODS + m_f2b.MODS + m_f3.MODS
+packs = m_f1.MODS + m_f2a.MODS + m_f2b.MODS + m_f3.MODS + m_f4.MODS
 mods = sorted([p['mod'] for p in packs], key=lambda m: int(m['n']))
 qs = [q for p in packs for q in p['qs']]
 cards = [c for p in packs for c in p['cards']]
 LIBIDS = {l['id'] for l in base.LIB}
 from balance import B
-import ex_f1, ex_f2a, ex_f2b, ex_f3
-EX = {**ex_f1.EX, **ex_f2a.EX, **ex_f2b.EX, **ex_f3.EX}
+import ex_f1, ex_f2a, ex_f2b, ex_f3, ex_f4
+EX = {**ex_f1.EX, **ex_f2a.EX, **ex_f2b.EX, **ex_f3.EX, **ex_f4.EX}
 for q in qs: q['ex'] = EX.get(q['id'], '').strip()
 assert not set(EX) - {q['id'] for q in qs}, set(EX) - {q['id'] for q in qs}
 for q in qs:

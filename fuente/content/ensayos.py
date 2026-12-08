@@ -6,6 +6,7 @@ GRUPOS = [
  ('f1', 'Fase 1 · La entidad y el Estado', ['M01', 'M02', 'M03', 'M04']),
  ('f2', 'Fase 2 · El trabajo del auxiliar', ['M05', 'M06', 'M07', 'M08', 'M09', 'M10', 'M11', 'M12']),
  ('f3', 'Fase 3 · Gestión y competencias', ['M13', 'M14']),
+ ('f4', 'Fase 4 · Derecho administrativo y servicio al ciudadano', ['M15', 'M16', 'M17']),
 ]
 
 def E(id, g, t, mods, min_, md):
@@ -157,5 +158,33 @@ Es fin de año y le piden verificar el inventario de la Procuraduría Regional d
 **La norma detrás:** Ley 1952, art. 38: usar los bienes solo para su fin (num. 5), salvaguardarlos (num. 22) y responder por su conservación y rendir cuenta (num. 23).
 
 > Para recordarlo: contar, comparar, trasladar lo movido, reportar lo que falta o sobra, y firmar el acta.
+'''),
+E('E06', 'f4', 'La vida de una resolución: de la petición a la firmeza', ['M16', 'M15'], 8, '''
+Siga un caso completo. Un exservidor pide a la División Gestión Humana que le reconozcan unas vacaciones no disfrutadas.
+
+1. **La petición.** Se radica el 2 de febrero. Es una petición general: 15 días hábiles para responder (Ley 1755, art. 14). Como la decisión **reconoce o niega un derecho**, se tramita como actuación administrativa y termina con una **resolución**.
+2. **Terceros.** Si la decisión pudiera afectar a otra persona (por ejemplo, a quien le pagaron por error esas vacaciones), se le **comunica** la actuación para que intervenga (CPACA, art. 37).
+3. **La decisión.** La resolución niega el pago. Debe ser motivada (art. 42) y decir qué recursos proceden, ante quién y en qué plazo (art. 67).
+4. **La notificación.**
+   - Si el exservidor **aceptó** la vía electrónica, queda notificado cuando **accede** al acto, y la entidad lo certifica (art. 56).
+   - Si no, se le **cita** dentro de 5 días (art. 68); si no viene en 5 días, se le notifica **por aviso**, que queda surtido al finalizar el día siguiente a su entrega (art. 69).
+5. **Los recursos.** Tiene **10 días** para presentar reposición, apelación o ambas (art. 76). Si quiere demandar después, la **apelación es obligatoria**. Mientras se deciden, la resolución no se ejecuta (efecto suspensivo, art. 79).
+6. **El silencio.** Si en **2 meses** no le deciden el recurso, se entiende negado y puede ir al juez (art. 86).
+7. **La firmeza.** Cuando se deciden los recursos, o vence el término sin que los presente, la resolución queda **en firme** (art. 87).
+8. **El juez.** Como el daño viene de un **acto**, el medio es la **nulidad y restablecimiento del derecho**, dentro de **4 meses** (arts. 138 y 164).
+9. **La revocatoria.** Puede pedirla, pero no revive los términos para demandar (art. 96), y no procede si ya se notificó el auto admisorio de la demanda (art. 95).
+
+## El papel del auxiliar en cada paso
+- Radicar con fecha y hora: de ahí se cuentan los términos.
+- Armar el expediente en orden cronológico, con la constancia de cada comunicación y notificación.
+- Llevar en el tablero de control las fechas: vencimiento de la respuesta, de los 10 días de recursos y de los 2 meses del silencio.
+- Expedir la constancia de ejecutoria cuando el jefe la pida, verificando que el acto ya está en firme.
+
+## Tres trampas que el examen repite
+1. «El correo se envió, entonces ya está notificado» → falso: cuenta el **acceso**.
+2. «No le contestaron el recurso, entonces ganó» → falso: el silencio es **negativo**.
+3. «Con la revocatoria le vuelven a correr los términos» → falso (art. 96).
+
+> Para recordarlo: radicar, comunicar, decidir, notificar, recurrir (10 días), esperar (2 meses), firmeza, juez (4 meses).
 '''),
 ]

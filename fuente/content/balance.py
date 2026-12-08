@@ -61,3 +61,31 @@ B = {
  'M06q04': {0: 'radicarlo y darle trámite, porque lo anónimo también se radica'},
  'M08q08': {0: 'vulnera la protección de datos sensibles y el deber de custodiar la información'},
 }
+
+# ---- v1.2 (M15 a M17)
+B.update({
+ 'M15q01': {1: 'descentralización, porque la función sale de la sede de Bogotá y la asumen las regiones, que pasan a decidir con autonomía propia sobre los certificados'},
+ 'M15q02': {1: 'no puede hacerlo, porque con la resolución la competencia pasó de manera definitiva al coordinador y solo una nueva ley podría devolvérsela'},
+ 'M15q03': {1: 'corresponde siempre al jefe de la División, porque es el titular original de la función y la delegación no traslada ninguna responsabilidad'},
+ 'M15q04': {1: 'es válida, siempre que la resolución sea escrita, identifique al secretario como delegatario y diga con precisión qué funciones se le delegan'},
+ 'M15q06': {3: 'pedir que el plan lo ejecute y reporte la oficina de planeación, porque como segunda línea de defensa es la responsable de los planes de mejoramiento'},
+ 'M15q07': {3: 'no es un control, porque las acciones para recuperar recursos públicos pagados de más solo las puede adelantar la Contraloría General de la República'},
+ 'M15q08': {2: 'de evaluación del riesgo, porque la entidad nunca identificó ni valoró el riesgo de que los servidores omitieran los procedimientos establecidos'},
+ 'M15q10': {2: 'esperar a que la entidad revoque de oficio su resolución, porque con la tutela el juez ya resolvió el fondo del retiro y la entidad debe acatarlo'},
+ 'M15q12': {1: 'presentar primero una acción de tutela, porque el acceso a la información pública es un derecho fundamental que se protege antes que cualquier otro'},
+ 'M16q01': {1: 'notificarle personalmente la decisión final cuando se expida, porque solo a partir de ese momento la cooperativa puede ejercer su defensa'},
+ 'M16q04': {1: 'es nula, y por eso toda la actuación debe empezar de nuevo desde la citación para que el proveedor pueda ejercer en debida forma su defensa'},
+ 'M16q05': {1: 'interponer solo el recurso de reposición, porque es el único que la ley exige agotar antes de acudir a la jurisdicción contencioso administrativa'},
+ 'M16q06': {1: 'el recurso se entiende concedido a su favor, porque la entidad dejó vencer el término sin decidir y debe asumir las consecuencias de su silencio'},
+ 'M16q07': {1: 'procedente, porque el principio de celeridad administrativa obliga a entender aprobado todo lo que la entidad no responde dentro del término'},
+ 'M16q10': {1: 'correcta, porque cada decisión nueva que expide la administración sobre el mismo asunto abre un nuevo término de caducidad para demandar'},
+ 'M16q11': {2: 'el acto puede ejecutarse en cualquier tiempo, porque los actos administrativos en firme conservan su obligatoriedad mientras no sean anulados por un juez'},
+ 'M16q13': {2: 'cuando la entidad expida la constancia de ejecutoria, que es el requisito para que cualquier acto administrativo particular adquiera firmeza'},
+ 'M16q14': {1: 'tiene razón, porque de los recursos ordinarios solo la apelación suspende la ejecución del acto mientras el superior toma una decisión'},
+ 'M17q02': {2: 'comunicativa, porque en la ventanilla no había un intérprete de lengua de señas disponible para atender al ciudadano en ese momento'},
+ 'M17q03': {3: 'remitir su solicitud a la oficina de atención a personas con discapacidad de la alcaldía, que tiene personal especializado para estos casos'},
+ 'M17q05': {1: 'se cumple con la publicación del informe de gestión en la web, porque así se garantiza la transparencia activa que exige la ley a la entidad'},
+ 'M17q07': {1: 'remitir a la comunidad el documento técnico completo en español, porque así cumple el deber legal de entregar toda la información solicitada'},
+ 'M17q09': {0: 'no tiene razón, porque el lenguaje claro busca que el ciudadano entienda y sepa qué hacer; la norma se cita, no se transcribe'},
+ 'M17q10': {1: 'exigir todos los requisitos propuestos desde el primer día, porque más soportes y autenticaciones les dan mayor seguridad jurídica a las constancias'},
+})
