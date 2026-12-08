@@ -9,11 +9,20 @@ import base, m_f1, m_f2a, m_f2b, m_f3, m_f4, ensayos
 packs = m_f1.MODS + m_f2a.MODS + m_f2b.MODS + m_f3.MODS + m_f4.MODS
 mods = sorted([p['mod'] for p in packs], key=lambda m: int(m['n']))
 qs = [q for p in packs for q in p['qs']]
+# banco ampliado (v1.3): content/banco/x_Mnn.py con QS (MQ) y EX; ids nuevos, los anteriores no cambian
+import glob, importlib
+BANCO_EX = {}
+for f in sorted(glob.glob(os.path.join(ROOT, 'content', 'banco', 'x_M*.py'))):
+    mod_ = importlib.import_module('banco.' + os.path.basename(f)[:-3])
+    for q in mod_.QS:
+        q['m'] = q['id'][:3]
+        qs.append(q)
+    BANCO_EX.update(mod_.EX)
 cards = [c for p in packs for c in p['cards']]
 LIBIDS = {l['id'] for l in base.LIB}
 from balance import B
 import ex_f1, ex_f2a, ex_f2b, ex_f3, ex_f4
-EX = {**ex_f1.EX, **ex_f2a.EX, **ex_f2b.EX, **ex_f3.EX, **ex_f4.EX}
+EX = {**ex_f1.EX, **ex_f2a.EX, **ex_f2b.EX, **ex_f3.EX, **ex_f4.EX, **BANCO_EX}
 for q in qs: q['ex'] = EX.get(q['id'], '').strip()
 assert not set(EX) - {q['id'] for q in qs}, set(EX) - {q['id'] for q in qs}
 for q in qs:
@@ -45,7 +54,7 @@ for q in qs:
     if q.get('lib') and q['lib'] not in LIBIDS: err.append('lib inexistente ' + q['id'] + ' ' + q['lib'])
     if q['p'].endswith('…') or q['p'].endswith('...'): err.append('enunciado con puntos suspensivos ' + q['id'])
     for o in q['o']:
-        if o['t'][:1].isupper() and not re.match(r'^(CCO|CC|BUSCARV|DIA|SUMA|CONTAR|CONCATENAR|PROMEDIO|MIPG|SIRI|=)', o['t']): err.append(f"opción con mayúscula inicial {q['id']}: {o['t'][:30]}")
+        if o['t'][:1].isupper() and not re.match(r'^(CCO|CC|BUSCARV|DIA|SUMA|CONTAR|CONCATENAR|PROMEDIO|MIPG|SIRI|=|División|Oficina|Procuraduría|Secretaría|Sala|Fiscalía|Contraloría|Registraduría|Defensoría|Excel|Word|Outlook|Ctrl|F4|SI\(|BUSCARX|Ley|Decreto|Inicio|Insertar|Archivo|Datos|Vista|Revisar|Referencias|Formato|Para|Windows|Alt|Ctrl)', o['t']): err.append(f"opción con mayúscula inicial {q['id']}: {o['t'][:30]}")
 for m in mods:
     for l in m['micro']:
         for f in l['fuentes']:
