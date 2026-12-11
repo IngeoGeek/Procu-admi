@@ -86,62 +86,62 @@ Estudie los módulos **en este orden**. Cada uno termina cuando su dominio en la
 
 ### Fase 1 · Conocer la entidad y el Estado (semanas 1 y 2)
 
-**M01. ¿Qué hace la Procuraduría?** · 3 lecciones · 22 casos · 8 fichas
+**M01. ¿Qué hace la Procuraduría?** · 3 lecciones · 49 casos · 8 fichas
 - Objetivo: explicar qué es la PGN, quién la dirige y sus funciones preventiva, de intervención y disciplinaria, y distinguirla de la Fiscalía y la Contraloría.
 - Norma base: Constitución, arts. 113, 117, 118 y 275 a 279; Decreto Ley 262 de 2000.
 
-**M02. Estructura y organización de la PGN** · 3 lecciones · 24 casos · 8 fichas
+**M02. Estructura y organización de la PGN** · 3 lecciones · 48 casos · 8 fichas
 - Objetivo: ubicar cada dependencia de la OPEC, aplicar la regla «quien instruye no juzga», la reserva disciplinaria y el certificado de antecedentes (SIRI).
 - Norma base: Decreto Ley 262 de 2000 modificado por el Decreto Ley 1851 de 2021; Ley 2094 de 2021; Ley 1952 de 2019, arts. 115 y 238; C-030 de 2023.
 
-**M03. Estado, función pública e integridad** · 3 lecciones · 30 casos · 8 fichas
+**M03. Estado, función pública e integridad** · 3 lecciones · 56 casos · 8 fichas
 - Objetivo: ramas y órganos de control, responsabilidad del servidor, principios de la función administrativa, carrera especial de la PGN y los cinco valores de integridad.
 - Norma base: Constitución, arts. 1, 2, 6, 113, 117, 121 a 125 y 209.
 
-**M04. Deberes del servidor y régimen disciplinario** · 2 lecciones · 28 casos · 8 fichas
+**M04. Deberes del servidor y régimen disciplinario** · 2 lecciones · 54 casos · 8 fichas
 - Objetivo: aplicar los deberes del art. 38 de la Ley 1952 que más aparecen (custodia, orden de llegada, bienes, términos) y entender cómo avanza un proceso disciplinario.
 - Norma base: Ley 1952 de 2019 (reformada por la Ley 2094 de 2021), arts. 9, 17, 38 y 115.
 
 ### Fase 2 · El trabajo del auxiliar (semanas 3 a 6)
 
-**M05. Gestión documental I: organizar el archivo** · 3 lecciones · 34 casos · 10 fichas
+**M05. Gestión documental I: organizar el archivo** · 3 lecciones · 73 casos · 10 fichas
 - Objetivo: clasificar, ordenar, foliar y describir expedientes con la TRD, el CCD y el FUID, respetando procedencia y orden original.
 - Norma base: Ley 594 de 2000, arts. 11, 23, 24 y 26; Acuerdo 001 de 2024 del AGN.
 
-**M06. Gestión documental II: radicar, distribuir y custodiar** · 2 lecciones · 32 casos · 9 fichas
+**M06. Gestión documental II: radicar, distribuir y custodiar** · 2 lecciones · 72 casos · 9 fichas
 - Objetivo: radicar sin errores (consecutivo, anulación, anónimos, correos), distribuir, prestar y entregar el puesto con inventario.
 - Norma base: Acuerdo 001 de 2024, arts. 1.3.2, 4.2.2 a 4.2.7 y 4.4.3; Ley 594, art. 15.
 
-**M07. Atención al usuario y derecho de petición** · 3 lecciones · 40 casos · 11 fichas
+**M07. Atención al usuario y derecho de petición** · 3 lecciones · 72 casos · 11 fichas
 - Objetivo: dominar los términos (15, 10, 30, 10 y el doble), las peticiones verbales, incompletas y sin competencia, y la atención preferente.
 - Norma base: Ley 1755 de 2015; CPACA, arts. 5, 7 y 9; Decreto 1166 de 2016.
 
-**M08. Expedir copias y proteger la información** · 2 lecciones · 28 casos · 7 fichas
+**M08. Expedir copias y proteger la información** · 2 lecciones · 54 casos · 7 fichas
 - Objetivo: decidir qué se entrega, qué se reserva y cuánto se cobra.
 - Norma base: Ley 1712 de 2014, arts. 18, 19, 21 y 28; Ley 1755, arts. 25, 27 y 29; Ley 1581 de 2012.
 
-**M09. Elaboración de documentos de oficina** · 2 lecciones · 26 casos · 8 fichas
+**M09. Elaboración de documentos de oficina** · 2 lecciones · 47 casos · 8 fichas
 - Objetivo: escoger el documento correcto (oficio, memorando, circular, acta, orden de pedido, orden de trabajo, cuenta) y redactarlo con lenguaje claro.
 - Norma base: GTC 185 de 2009; plantillas del Sistema de Gestión de la PGN.
 
-**M10. Herramientas ofimáticas** · 3 lecciones · 34 casos · 9 fichas
+**M10. Herramientas ofimáticas** · 3 lecciones · 73 casos · 9 fichas
 - Objetivo: resolver situaciones de oficina con Word (estilos, combinar correspondencia, secciones), Excel (CONTAR.SI, SUMAR.SI, BUSCARV, DIA.LAB, $A$1, tablas dinámicas, formato condicional) y correo seguro.
 
-**M11. Manejo de inventarios y almacén** · 2 lecciones · 28 casos · 8 fichas
+**M11. Manejo de inventarios y almacén** · 2 lecciones · 52 casos · 8 fichas
 - Objetivo: tramitar pedidos y salidas según existencias, hacer la toma física y reportar faltantes y sobrantes.
 - Norma base: Ley 1952, art. 38, nums. 5, 22 y 23; procedimiento de almacén de la entidad.
 
-**M12. Control de asuntos, términos y soportes** · 2 lecciones · 24 casos · 6 fichas
+**M12. Control de asuntos, términos y soportes** · 2 lecciones · 44 casos · 6 fichas
 - Objetivo: llevar un tablero de control, contar días hábiles sin error y revisar soportes antes de tramitar.
 
 ### Fase 3 · Gestión y competencias (semana 6)
 
-**M13. Sistemas de gestión: MIPG, calidad y control interno** · 3 lecciones · 34 casos · 10 fichas · **tema prioritario**
+**M13. Sistemas de gestión: MIPG, calidad y control interno** · 3 lecciones · 73 casos · 10 fichas · **tema prioritario**
 - Objetivo: entender MIPG de una vez (siete dimensiones, 19 políticas, FURAG), ubicar cada tarea en su dimensión, diferenciar corrección y acción correctiva, y aplicar las líneas de defensa.
 - Norma base: Decreto 1499 de 2017; Resoluciones PGN 124 de 2020 (MIPGN) y 329 de 2021 (Sistema de Gestión de Calidad).
 - Lectura clave: «MIPG para quien nunca lo entendió».
 
-**M14. Competencias comportamentales de la PGN** · 2 lecciones · 24 casos · 7 fichas
+**M14. Competencias comportamentales de la PGN** · 2 lecciones · 46 casos · 7 fichas
 - Objetivo: reconocer las cinco competencias del cargo con su nivel y responder con coherencia la prueba (posible elección forzada).
 - Fuente: Diccionario de Competencias Comportamentales de la PGN; guía de pruebas del concurso 2012-2013.
 
@@ -149,16 +149,16 @@ Estudie los módulos **en este orden**. Cada uno termina cuando su dominio en la
 
 Fase de refuerzo agregada el 8 de diciembre de 2026 a partir del diagnóstico de sus cuestionarios: los errores se concentraron en organización del Estado, notificaciones, recursos, silencio administrativo, revocatoria directa y control interno. Son temas del conocimiento esencial común «gestión pública y funcionamiento del Estado» y del específico «atención al usuario».
 
-**M15. Organización del Estado, control y protección de derechos** · 3 lecciones · 30 casos · 12 fichas · **tema prioritario**
+**M15. Organización del Estado, control y protección de derechos** · 3 lecciones · 59 casos · 12 fichas · **tema prioritario**
 - Objetivo: distinguir desconcentración, delegación y descentralización; saber qué hace (y qué no) la oficina de control interno; orientar al ciudadano entre tutela, cumplimiento, acción popular, nulidad y restablecimiento y reparación directa.
 - Norma base: Ley 489 de 1998, arts. 7 a 12; Ley 87 de 1993, art. 9; Decreto 2591 de 1991, art. 8; CPACA, arts. 137, 138, 140, 146 y 164.
 
-**M16. El procedimiento administrativo (CPACA) paso a paso** · 3 lecciones · 38 casos · 13 fichas · **tema prioritario**
+**M16. El procedimiento administrativo (CPACA) paso a paso** · 3 lecciones · 70 casos · 13 fichas · **tema prioritario**
 - Objetivo: seguir una actuación desde la petición hasta la firmeza: terceros, notificación personal, por aviso y electrónica, recursos, silencio, revocatoria directa y pérdida de ejecutoriedad.
 - Norma base: Ley 1437 de 2011, arts. 37, 56 (mod. Ley 2080 de 2021), 67 a 72, 74 a 97.
 - Lectura clave: «La vida de una resolución: de la petición a la firmeza».
 
-**M17. Servicio al ciudadano, accesibilidad y trámites** · 3 lecciones · 24 casos · 10 fichas
+**M17. Servicio al ciudadano, accesibilidad y trámites** · 3 lecciones · 49 casos · 10 fichas
 - Objetivo: clasificar PQRSD, reconocer barreras y ajustes razonables, aplicar la accesibilidad de la información, no exigir lo que la entidad ya tiene y entender la rendición de cuentas.
 - Norma base: Ley 1474 de 2011, art. 76; Ley 1618 de 2013; Ley 1712 de 2014, art. 8; Decreto Ley 019 de 2012; Ley 1757 de 2015, art. 48.
 

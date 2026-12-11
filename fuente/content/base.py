@@ -14,7 +14,7 @@ FUN = [
  "Desempeñar las demás funciones asignadas acordes con el nivel, tipo, grado y propósito del cargo."]
 
 META = {
- "version": "1.6 · 11 dic 2026",
+ "version": "1.7 · 11 dic 2026",
  "titulo": "Estudio PGN · Auxiliar Administrativo 5AM-09",
  "opecs": [
   {"id": "243", "nombre": "Auxiliar Administrativo 5AM-09 · Convocatoria 243-2026 (nivel administrativo)",
