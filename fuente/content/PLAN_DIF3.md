@@ -29,3 +29,4 @@ Estado:
 - M16: 6 casos d3 (q65-q70): CPACA arts. 56, 69, 72, 76, 83, 86, 91, 92 y 97, leídos en el navegador; fechas de 2027 con festivos calculadas con Python. chk sin problemas.
 - M08: 5 casos d3 (q50-q54): Ley 1712 arts. 3, 4 par., 5 par., 6 lit. k (con C-274 de 2013), 19, 21, 25 par. y 28, leídos en el navegador. chk sin problemas.
 - M12: 4 casos d3 (q41-q44): CPACA arts. 12, 14 y 30 leídos en el navegador; Ley 4 de 1913 art. 62 (Gestor Normativo); formato condicional de Excel con referencias mixtas. Fechas 2027 con festivos calculadas con Python. chk sin problemas.
+- M04: 3 casos d3 (x_M04_h, q52-q54): Ley 1952 arts. 44 (socio de hecho), 56 num. 2 y 61 num. 3, leídos en el normograma. PGN completo: 300 casos d3 en la app.
