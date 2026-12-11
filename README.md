@@ -6,19 +6,19 @@ App de estudio sin internet (PWA) y plan completo para el concurso de la **Procu
 - **Plan de estudio:** [PLAN.md](PLAN.md) (también dentro de la app: Estudiar → «Ver el plan completo»).
 - **Respaldo en un solo archivo:** `descargas/estudio-pgn-243-un-solo-archivo.html` (se abre directo en el navegador, sin instalar nada).
 
-## Qué trae (versión 1.4, 11 de diciembre de 2026)
+## Qué trae (versión 1.5, 11 de diciembre de 2026)
 
 | Contenido | Cantidad |
 |---|---|
 | Módulos secuenciales (4 fases) | 17 |
 | Microlecciones con mapa conceptual | 44 |
-| Casos en formato examen (caso + enunciado incompleto + 4 opciones, con explicación de cada opción) | 600 |
-| Explicaciones ampliadas (la regla, su interpretación, aplicación al caso y trampas; en ofimática, paso a paso con menús y fórmulas) | 600, de 112 palabras en promedio |
+| Casos en formato examen (caso + enunciado incompleto + 4 opciones, con explicación de cada opción) | 800 |
+| Explicaciones ampliadas (la regla, su interpretación, aplicación al caso y trampas; en ofimática, paso a paso con menús y fórmulas) | 800, de 117 palabras en promedio |
 | Fichas de repaso espaciado (SM-2) | 152 |
 | Lecturas con casos resueltos | 7 |
 | Normas en la biblioteca, con artículos y enlaces | 27 |
 
-La opción correcta es la más larga solo en el 31 % de los casos, y las opciones se barajan al mostrarlas.
+La opción correcta es la más larga solo en el 28 % de los casos, y las opciones se barajan al mostrarlas.
 
 ## Los 17 módulos
 
@@ -28,6 +28,10 @@ La opción correcta es la más larga solo en el 31 % de los casos, y las opcione
 | 2 · El trabajo del auxiliar | M05 Gestión documental I · M06 Gestión documental II · M07 Atención al usuario y derecho de petición · M08 Expedir copias y proteger la información · M09 Documentos de oficina · M10 Herramientas ofimáticas · M11 Inventarios y almacén · M12 Control de asuntos, términos y soportes |
 | 3 · Gestión y competencias | M13 Sistemas de gestión: MIPG, calidad y control interno · M14 Competencias comportamentales de la PGN |
 | 4 · Derecho administrativo y servicio al ciudadano (nueva en la v1.2) | M15 Organización del Estado, control y protección de derechos · M16 El procedimiento administrativo (CPACA) paso a paso · M17 Servicio al ciudadano, accesibilidad y trámites |
+
+### Novedades de la versión 1.5
+
+El banco pasó de 600 a **800 casos propios**: 200 nuevos en el estilo de los operadores del examen, para llegar a 300 casos de ese estilo. Cubren los 17 módulos, con más peso en atención al usuario y derecho de petición, expedición de copias y reserva, gestión documental, régimen disciplinario y procedimiento administrativo. Cada artículo citado se verificó en el normograma oficial. Los identificadores anteriores no cambiaron, así que el progreso guardado se conserva.
 
 ### Novedades de la versión 1.4
 
