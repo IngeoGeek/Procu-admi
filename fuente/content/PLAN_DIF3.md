@@ -28,3 +28,4 @@ Estado:
 - M14: 6 casos d3 (q41-q46): dilemas de competencias apoyados en Ley 1437 arts. 7 y 9, Ley 1755 arts. 14, 15 y 21, DL 019 art. 9, Ley 594 art. 15 y Acuerdo AGN 001 de 2024. chk sin problemas.
 - M16: 6 casos d3 (q65-q70): CPACA arts. 56, 69, 72, 76, 83, 86, 91, 92 y 97, leídos en el navegador; fechas de 2027 con festivos calculadas con Python. chk sin problemas.
 - M08: 5 casos d3 (q50-q54): Ley 1712 arts. 3, 4 par., 5 par., 6 lit. k (con C-274 de 2013), 19, 21, 25 par. y 28, leídos en el navegador. chk sin problemas.
+- M12: 4 casos d3 (q41-q44): CPACA arts. 12, 14 y 30 leídos en el navegador; Ley 4 de 1913 art. 62 (Gestor Normativo); formato condicional de Excel con referencias mixtas. Fechas 2027 con festivos calculadas con Python. chk sin problemas.
