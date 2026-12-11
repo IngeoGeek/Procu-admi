@@ -9,7 +9,7 @@ MQ('M04q29', 'En la Procuraduría Regional de Instrucción de Antioquia, un abog
   [('procedente, porque conocer el expediente permite al abogado decidir con más rapidez y con mejor información sobre los hechos investigados', 'La ley exige que juzgue un funcionario distinto del que instruyó.'),
    ('procedente, siempre que el alcalde investigado lo acepte por escrito, porque la separación de funciones es una garantía que puede renunciarse', 'No es una garantía renunciable por el investigado.'),
    ('improcedente, porque los fallos disciplinarios contra alcaldes solo pueden dictarlos los jueces de la República y no la Procuraduría', 'La Procuraduría sí juzga disciplinariamente a los alcaldes.')],
-  'Ley 1952 de 2019, art. 12 (modificado por la Ley 2094 de 2021, art. 1)', lib='L2094', d=2, b=3, f='mejor',
+  'Ley 1952 de 2019, art. 12 (modificado por la Ley 2094 de 2021, art. 3)', lib='L2094', d=2, b=3, f='mejor',
   r='Quien instruye no juzga: funcionarios distintos e independientes.'),
 
 MQ('M04q30', 'Una servidora de una alcaldía fue investigada por una falta grave que, según el expediente, cometió por descuido, sin intención: no verificó un requisito que cualquier persona cuidadosa habría revisado. Un estudiante de práctica de la Procuraduría Provincial de Neiva pregunta qué sanción correspondería si se prueba la falta en esa modalidad.',
@@ -18,7 +18,7 @@ MQ('M04q30', 'Una servidora de una alcaldía fue investigada por una falta grave
   [('destitución e inhabilidad general de diez a veinte años', 'Es la sanción para las faltas gravísimas dolosas.'),
    ('multa de diez a ciento ochenta días del salario básico', 'Es la sanción para las faltas leves dolosas.'),
    ('suspensión de tres a dieciocho meses con inhabilidad especial', 'Es la sanción para las faltas graves dolosas.')],
-  'Ley 1952 de 2019, art. 48 (modificado por la Ley 2094 de 2021)', lib='L2094', d=2, b=2, f='cuanto',
+  'Ley 1952 de 2019, art. 48 (modificado por la Ley 2094 de 2021, art. 9)', lib='L2094', d=2, b=2, f='cuanto',
   r='Grave culposa: suspensión de 1 a 12 meses. Grave dolosa: 3 a 18 meses.'),
 
 MQ('M04q31', 'En la Procuraduría Provincial de Mocoa, una creciente súbita del río inundó la sede durante cuatro días y cortó la energía y el acceso. Al regresar, el auxiliar encuentra que tres peticiones vencieron en esos días sin respuesta. Un compañero le dice que con seguridad lo van a sancionar por dejar vencer los términos.',
@@ -27,7 +27,7 @@ MQ('M04q31', 'En la Procuraduría Provincial de Mocoa, una creciente súbita del
   [('tiene razón, porque el vencimiento de un término siempre es una falta disciplinaria, cualquiera que sea la causa que lo haya producido', 'La fuerza mayor excluye la responsabilidad.'),
    ('tiene razón, aunque la sanción sería solo una amonestación verbal, porque las faltas cometidas por fuerza mayor se consideran leves culposas', 'La fuerza mayor no gradúa la falta: excluye la responsabilidad.'),
    ('no habrá ninguna consecuencia y puede dejar las tres peticiones sin respuesta, porque la inundación extinguió la obligación de responderlas', 'La obligación de responder sigue; debe tramitarse cuanto antes.')],
-  'Ley 1952 de 2019, art. 31, num. 1 (modificado por la Ley 2094 de 2021)', lib='L1952', d=2, b=3, f='mejor',
+  'Ley 1952 de 2019, art. 31, num. 1 (modificado por la Ley 2094 de 2021, art. 5)', lib='L1952', d=2, b=3, f='mejor',
   r='Fuerza mayor probada: no hay responsabilidad disciplinaria. Igual se responde cuanto antes.'),
 
 MQ('M04q32', 'Una persona contratada por prestación de servicios para digitar datos en la Procuraduría Regional del Magdalena comete un error grave en una base de datos. El jefe pide abrirle investigación disciplinaria como a cualquier servidor. La contratista no ejerce funciones públicas, no administra recursos públicos ni hace supervisión o interventoría.',
@@ -63,7 +63,7 @@ MQ('M04q35', 'Una auxiliar de la Procuraduría Regional del Vichada archivó por
   [('culpa gravísima, porque todo error en el manejo de un expediente es una desatención elemental de las reglas de obligatorio cumplimiento', 'La culpa gravísima exige ignorancia supina, desatención elemental o violación manifiesta.'),
    ('dolo, porque la auxiliar sabía que su función incluía revisar el radicado y aun así archivó el memorial en un expediente que no era el suyo', 'El dolo exige conocer y querer la conducta; aquí no hubo intención.'),
    ('culpa leve sancionable con amonestación escrita, porque los errores de archivo se consideran siempre de menor importancia en la entidad', 'La culpa leve no es sancionable en materia disciplinaria.')],
-  'Ley 1952 de 2019, art. 29 (modificado por la Ley 2094 de 2021)', lib='L2094', d=3, b=3, f='comprension',
+  'Ley 1952 de 2019, art. 29 (modificado por la Ley 2094 de 2021, art. 4)', lib='L2094', d=3, b=3, f='comprension',
   r='Culpa grave: falta del cuidado de cualquier persona del común. La culpa leve no se sanciona.'),
 
 MQ('M04q36', 'En la ventanilla de la Procuraduría Provincial de Leticia, el auxiliar ve cómo un compañero recibe un billete de un usuario a cambio de «adelantar» el reparto de su queja. El auxiliar no quiere problemas con su compañero y decide no decir nada, porque considera que no es asunto suyo.',
