@@ -13,3 +13,4 @@ Casos nuevos: archivos content/banco/x_Mnn_h.py.
 PGN: 85 de dificultad 3 + 24 subidos = 109; faltan 191 nuevos.
 Reparto: M01 13 · M02 10 · M03 7 · M04 3 · M05 21 · M06 20 · M07 20 · M08 5 · M09 11 · M10 12 · M11 9 · M12 4 · M13 19 · M14 6 · M15 11 · M16 6 · M17 14.
 Estado:
+- M05: 21 (M05q53-q73), Ley 594 y Acuerdo AGN 001 de 2024; 2 con v=False (q67 destino de la transferencia secundaria, q72 borradores).
