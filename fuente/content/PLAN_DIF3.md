@@ -22,3 +22,4 @@ Estado:
 - M10: 12 (M10q62-q73), Excel (referencias, BUSCARV aproximada, SI anidado, DIA.LAB/DIAS.LAB con festivos 2027, CONTAR.SI.CONJUNTO con fechas, PROMEDIO.SI, SUMAPRODUCTO, TEXTO) y suplantación; cálculos comprobados con Python.
 - M09: 11 (M09q37-q47), documentos de oficina: tipo de documento, lenguaje claro y respuesta de fondo (Ley 1755 arts. 13 y 17), datos personales en circulares (Ley 1712 art. 18), actas, y cálculos de informes, cuenta de cobro y pedido comprobados con Python; sin cifras de la GTC 185.
 - M15: 11 (M15q49-q59), Ley 489 de 1998 (arts. 9-12, 14, 38 par. 1 y 69) y Decreto 2591 de 1991 (arts. 5, 6, 8, 10, 23, 25, 27, 29, 31 y 52); fecha de la tutela transitoria comprobada con Python; todos verificados.
+- M02: 10 (M02q39-q48), Decreto Ley 262 de 2000 con el Decreto Ley 1851 de 2021 (arts. 9-13, 15-18B y 20): reparto entre dependencias; todos verificados.
