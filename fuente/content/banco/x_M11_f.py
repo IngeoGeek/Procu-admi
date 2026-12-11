@@ -1,0 +1,100 @@
+# -*- coding: utf-8 -*-
+"""Banco v1.5 · M11 Manejo de inventarios y almacén. Casos propios en estilo calibrado (q32-q40).
+Ley 1952 de 2019, art. 39, num. 12, y Código Penal (Ley 599 de 2000), arts. 397, 398 y 400, con las penas de la Ley 890 de 2004, verificados en el normograma oficial.
+Los cálculos de kardex se comprobaron con Python; las reglas de pedido de cada caso las fija el propio caso."""
+from _h import MQ
+
+QS = [
+MQ('M11q32', 'La auxiliar de la Procuraduría Provincial de Chiquinquirá lleva el kardex de resmas de papel. El mes empezó con 40 resmas; el día 5 entraron 120 de una compra; durante el mes salieron 35, 48 y 22 resmas a distintas dependencias, y el día 28 la Oficina Jurídica reintegró 5 resmas que no usó. El coordinador le pide el saldo final para el cierre.',
+   'Aplicando la lógica del kardex de entradas, salidas y saldo para los bienes de consumo, el saldo final del mes es de',
+  ('60 resmas, porque al saldo inicial se suman la compra y el reintegro, y se restan las tres salidas del mes', '40 + 120 + 5 − (35 + 48 + 22) = 60.'),
+  [('55 resmas, porque el reintegro no se registra en el kardex, ya que esas resmas habían salido antes del almacén', 'El reintegro es una entrada y aumenta el saldo.'),
+   ('50 resmas, porque el reintegro se registra como una salida adicional, ya que las resmas vienen de otra dependencia', 'El reintegro devuelve bienes al almacén: suma.'),
+   ('160 resmas, porque las salidas a otras dependencias de la misma provincial no disminuyen las existencias del almacén', 'Toda salida entregada disminuye el saldo.')],
+  'Control de existencias de bienes de consumo (kardex)', lib='', d=2, b=3, f='calculo',
+  r='Saldo = inicial + entradas (incluidos reintegros) − salidas.'),
+
+MQ('M11q33', 'El kardex de bolígrafos de la Procuraduría Regional del Quindío se lleva en unidades. Al empezar la semana había 14 unidades. El martes llegaron 5 cajas, cada una con 12 bolígrafos, según la factura y el conteo del acta de recibo. Durante la semana se entregaron 23 unidades a tres dependencias con su orden de pedido firmada.',
+   'Aplicando la lógica del kardex y la unidad de medida en que se lleva el control, el saldo al cierre de la semana es de',
+  ('51 unidades, porque las 5 cajas equivalen a 60 bolígrafos, que se suman a las 14 iniciales antes de restar las 23 entregadas', '14 + 5 × 12 − 23 = 51.'),
+  [('41 unidades, porque cada caja de bolígrafos se registra como diez unidades, que es la presentación más común del mercado', 'La caja trae 12, según la factura y el acta.'),
+   ('74 unidades, porque las entregas a las dependencias se descuentan del kardex solo al cierre del mes y no al de la semana', 'Las salidas se registran cuando ocurren.'),
+   ('el saldo no se puede calcular, porque las entradas llegaron en cajas y las salidas en unidades, y deben anotarse en kardex distintos', 'Se convierte todo a la unidad del kardex.')],
+  'Control de existencias de bienes de consumo (kardex)', lib='', d=2, b=3, f='calculo',
+  r='Convierta todo a la unidad del kardex antes de sumar y restar.'),
+
+MQ('M11q34', 'La Procuraduría Provincial de Facatativá fijó para el papel la siguiente regla interna: el pedido al almacén general se hace cuando el saldo baje al consumo de los días que tarda la entrega más una reserva de seguridad. Se consumen en promedio 3 resmas por día hábil, la entrega tarda 10 días hábiles y la reserva es de 15 resmas.',
+   'Aplicando la regla interna de la provincial para calcular el punto de pedido, el auxiliar debe solicitar el papel cuando el saldo llegue a',
+  ('45 resmas, porque el consumo de los 10 días de entrega es de 30 resmas y a ese consumo se le suma la reserva de 15', '3 × 10 + 15 = 45.'),
+  [('30 resmas, porque la reserva de seguridad solo se usa en casos de emergencia y no se tiene en cuenta para el punto de pedido', 'La regla del caso incluye la reserva.'),
+   ('75 resmas, porque la reserva de seguridad también se multiplica por el consumo diario de cada día que tarda la entrega', 'La reserva se suma una sola vez.'),
+   ('18 resmas, porque el punto de pedido se obtiene sumando el consumo de un día con la reserva de seguridad fijada', 'Debe cubrirse el consumo de todos los días de entrega.')],
+  'Regla interna de reposición (punto de pedido)', lib='', d=2, b=3, f='calculo',
+  r='Punto de pedido = consumo diario × días de entrega + reserva.'),
+
+MQ('M11q35', 'Para su próximo pedido bimestral, la Procuraduría Regional del Cesar aplica esta regla: se pide lo necesario para dos meses según el consumo promedio de los tres últimos meses, descontando lo que haya en existencia. En el kardex de tóneres, las salidas de esos tres meses fueron 36, 42 y 30 unidades, y hoy el saldo es de 20 unidades.',
+   'Aplicando la regla de la regional para calcular el pedido con base en el consumo real, la cantidad que debe pedir el auxiliar es de',
+  ('52 unidades, porque el consumo promedio es de 36 al mes, se necesitan 72 para dos meses y se descuentan las 20 en existencia', '(36 + 42 + 30) / 3 = 36; 36 × 2 = 72; 72 − 20 = 52.'),
+  [('72 unidades, porque el saldo existente se reserva para emergencias y no se descuenta al calcular el pedido bimestral', 'La regla del caso ordena descontar la existencia.'),
+   ('92 unidades, porque al consumo de los dos meses se le suma el saldo actual, para no quedarse nunca sin tóneres', 'Sumar el saldo lleva a pedir de más.'),
+   ('88 unidades, porque se pide el consumo total de los tres últimos meses y se descuentan las unidades en existencia', 'El pedido cubre dos meses, no tres.')],
+  'Regla interna de pedido según consumo promedio', lib='', d=2, b=3, f='calculo',
+  r='Pedido = consumo promedio × meses a cubrir − existencias.'),
+
+MQ('M11q36', 'En la toma física de la Procuraduría Provincial de Ocaña faltan 12 tóneres. Se establece que el auxiliar a cargo del depósito dejó la puerta abierta durante una semana mientras pintaban la oficina, aunque se le había pedido cerrarla. En una reunión, un compañero opina: «Como él no se los llevó, no tiene ninguna responsabilidad».',
+   'De acuerdo con el régimen disciplinario y penal aplicable a quien custodia bienes del Estado, usted le responde que su compañero',
+  ('no tiene razón, porque la ley prohíbe dar lugar por descuido a la pérdida de bienes, y esa conducta puede ser además peculado culposo', 'Ley 1952, art. 39, num. 12; Código Penal, art. 400.'),
+  [('tiene razón, porque la responsabilidad por bienes del Estado solo surge cuando el servidor se los apropia para sí o para un tercero', 'También se responde por dar lugar a su pérdida por culpa.'),
+   ('no tiene razón, porque el custodio responde por cualquier faltante como peculado por apropiación, aunque no se haya llevado nada', 'Sin apropiación no hay peculado por apropiación.'),
+   ('tiene razón, porque la pérdida ocurrió durante una obra de pintura y en ese caso la responsabilidad es solo del contratista', 'El deber de custodia seguía a cargo del auxiliar.')],
+  'Ley 1952 de 2019, art. 39, num. 12; Código Penal, art. 400', lib='L1952', d=3, b=3, f='comprension',
+  r='Dar lugar por descuido a la pérdida de bienes también genera responsabilidad.'),
+
+MQ('M11q37', 'Un conductor de la Procuraduría Regional del Tolima usa el sábado la camioneta oficial para trasladar los muebles de su mudanza, sin autorización y fuera de toda comisión. El lunes la devuelve limpia, con el tanque lleno y sin ningún daño. Un compañero sostiene que «como la devolvió intacta, no hubo ninguna falta ni delito».',
+   'De acuerdo con lo que dispone el Código Penal sobre los delitos contra la administración pública, usted le responde que su compañero',
+  ('no tiene razón, porque el uso indebido de bienes del Estado confiados por razón de las funciones es peculado por uso, aunque se devuelvan', 'Código Penal, art. 398.'),
+  [('tiene razón, porque el peculado solo existe cuando el servidor se queda con el bien o cuando el bien sufre algún daño o pérdida', 'El peculado por uso no exige apropiación ni daño.'),
+   ('no tiene razón, porque su conducta es peculado culposo, ya que el conductor dio lugar por su descuido a que el vehículo oficial se usara mal', 'El uso fue voluntario, no un descuido.'),
+   ('tiene razón, porque el uso de un vehículo oficial un fin de semana se corrige pagando el combustible, y con eso termina el asunto', 'Pagar el combustible no borra el uso indebido.')],
+  'Código Penal (Ley 599 de 2000), art. 398', lib='', d=2, b=3, f='comprension',
+  r='Peculado por uso: usar indebidamente o permitir que otro use bienes del Estado.'),
+
+MQ('M11q38', 'El auxiliar encargado de los equipos de la Procuraduría Provincial de Honda presta a su cuñado, para un evento privado de fin de semana, el videoproyector de la sala de audiencias, que tiene asignado en su inventario individual. El videoproyector vuelve el lunes sin daños. Su jefe pregunta si el auxiliar incurrió en alguna conducta, ya que él mismo no lo usó.',
+   'De acuerdo con lo que dispone el Código Penal sobre el peculado por uso, la respuesta adecuada es que el auxiliar',
+  ('pudo incurrir en peculado por uso, porque el tipo penal incluye al servidor que permite que otro use indebidamente bienes del Estado', 'Código Penal, art. 398: «use o permita que otro use».'),
+  [('no incurrió en ninguna conducta, porque el peculado por uso exige que sea el propio servidor quien utilice el bien para su beneficio personal', 'También comete el delito quien permite que otro use.'),
+   ('pudo incurrir en peculado por apropiación, porque al prestar el bien a un tercero dispuso de él como si fuera de su propiedad', 'No se apropió del bien: lo prestó y volvió.'),
+   ('no incurrió en ninguna conducta, porque el préstamo fue un fin de semana y el bien no hacía falta para las audiencias', 'Que no hiciera falta no vuelve debido el uso.')],
+  'Código Penal (Ley 599 de 2000), art. 398', lib='', d=2, b=3, f='contrastado',
+  r='Prestar a otro un bien del Estado para fines privados también es peculado por uso.'),
+
+MQ('M11q39', 'Una servidora de la Procuraduría Regional de Boyacá lleva a una diligencia el computador portátil que tiene a su cargo y, por distracción, lo olvida en un taxi. Pese a las búsquedas, el equipo no aparece. No hay ninguna prueba de que ella haya querido quedarse con el portátil ni de que lo haya vendido o entregado a otra persona.',
+   'De acuerdo con los tipos de peculado del Código Penal, la conducta que podría configurarse en este caso es la de',
+  ('peculado culposo, porque por culpa dio lugar a que se extraviara un bien del Estado que se le había confiado por sus funciones', 'Código Penal, art. 400.'),
+  [('peculado por apropiación, porque el portátil salió de la entidad y no regresó, de modo que se entiende que la servidora lo hizo suyo', 'No hay apropiación: hubo descuido.'),
+   ('peculado por uso, porque la servidora utilizó el portátil por fuera de la sede, aunque la diligencia era parte de sus funciones', 'Usarlo en una diligencia oficial no es uso indebido.'),
+   ('ninguna, porque el extravío de un bien del Estado por un descuido nunca genera responsabilidad penal para el servidor que lo tenía', 'El art. 400 sanciona justamente la culpa.')],
+  'Código Penal (Ley 599 de 2000), arts. 397, 398 y 400', lib='', d=3, b=3, f='quepasa',
+  r='Pérdida por descuido de un bien a cargo: peculado culposo.'),
+
+MQ('M11q40', 'En el kardex de carpetas de la Procuraduría Provincial de Sogamoso, el saldo inicial del trimestre era de 30 paquetes, entraron 50 y salieron 62 con sus órdenes de pedido firmadas. En la toma física de fin de trimestre, el auxiliar cuenta 15 paquetes en el depósito y no encuentra ningún soporte de otra salida.',
+   'Aplicando la lógica del kardex y el procedimiento ante las diferencias de la toma física, lo que corresponde es',
+  ('registrar un faltante de 3 paquetes frente al saldo de 18 que da el kardex, e informarlo por escrito al jefe para su revisión', '30 + 50 − 62 = 18; 18 − 15 = 3 faltantes.'),
+  [('registrar un sobrante de 3 paquetes, porque el conteo físico es menor que el saldo y la diferencia se suma a las existencias', 'Si el físico es menor que el kardex, hay faltante.'),
+   ('ajustar el kardex a 15 paquetes sin dejar ningún informe, porque lo que vale para el cierre es lo que se cuenta en el depósito', 'Las diferencias se informan; no se ajustan en silencio.'),
+   ('comprar 3 paquetes con dinero propio y no informar nada, porque así el saldo del kardex vuelve a coincidir con el conteo físico', 'Reponer a escondidas oculta la diferencia.')],
+  'Control de existencias (kardex) y toma física', lib='', d=2, b=3, f='calculo',
+  r='Kardex mayor que el físico: faltante, y se informa por escrito.'),
+]
+
+EX = {
+'M11q32': "**La regla.** El kardex de un bien de consumo registra cada movimiento: el saldo se obtiene sumando al saldo inicial todas las entradas y restando todas las salidas. Un reintegro, es decir, la devolución al almacén de bienes que una dependencia no usó, es una entrada. **Interpretación.** Las salidas a otras dependencias de la misma sede sí disminuyen las existencias del almacén, porque los bienes ya no están bajo su custodia. **En este caso.** Entradas: 120 + 5 = 125. Salidas: 35 + 48 + 22 = 105. Saldo: 40 + 125 − 105 = 60 resmas. **Las trampas.** Omitir el reintegro (55); restarlo como si fuera salida (50); no descontar las salidas internas (160).",
+'M11q33': "**La regla.** El kardex se lleva en una sola unidad de medida. Cuando un bien entra en otra presentación (cajas, paquetes), se convierte a la unidad del kardex con el dato de la factura y del acta de recibo antes de registrarlo. **Interpretación.** No se crean kardex distintos por presentación, ni se suponen contenidos que no constan en los soportes. **En este caso.** 5 cajas × 12 = 60 unidades. Saldo: 14 + 60 − 23 = 51 unidades. **Las trampas.** Suponer diez por caja (41); aplazar el registro de las salidas hasta fin de mes (74); creer que no se puede calcular porque las unidades son distintas.",
+'M11q34': "**La regla.** El caso fija la regla de la provincial: el punto de pedido es el consumo diario por los días que tarda la entrega, más una reserva de seguridad. Es una regla práctica de reposición que evita quedarse sin existencias mientras llega el pedido. **Interpretación.** La reserva cubre imprevistos (un consumo mayor o una entrega tardía), y se suma una sola vez. **En este caso.** 3 resmas × 10 días = 30 resmas de consumo durante la entrega; 30 + 15 = 45. Cuando el saldo llega a 45, se hace el pedido. **Las trampas.** Omitir la reserva (30); multiplicar también la reserva (75); tomar un solo día de consumo (18).",
+'M11q35': "**La regla.** El caso fija la regla de la regional: pedir lo necesario para dos meses según el consumo promedio de los tres últimos meses, descontando la existencia. Pedir según el consumo real evita acumular bienes que se deterioran o quedarse sin ellos. **Interpretación.** El promedio se obtiene sumando las salidas de los tres meses y dividiendo entre tres. **En este caso.** (36 + 42 + 30) / 3 = 36 al mes; 36 × 2 = 72 para el bimestre; 72 − 20 en existencia = 52 unidades. **Las trampas.** No descontar el saldo (72); sumarlo (92); pedir el consumo de tres meses en lugar de dos (88).",
+'M11q36': "**La regla.** La Ley 1952 de 2019, art. 39, num. 12, prohíbe a todo servidor ocasionar daño o dar lugar a la pérdida de bienes, elementos, expedientes o documentos que hayan llegado a su poder por razón de sus funciones. El Código Penal, art. 400, tipifica el peculado culposo: el servidor que, respecto de bienes del Estado cuya custodia se le confió por sus funciones, por culpa dé lugar a que se extravíen, pierdan o dañen. **Interpretación.** No hace falta llevarse los bienes: basta el descuido en la custodia. **En este caso.** Dejar abierta la puerta del depósito una semana, contra lo ordenado, da lugar a la pérdida. **Las trampas.** Exigir apropiación; llamarlo peculado por apropiación; trasladar la culpa al contratista de la pintura.",
+'M11q37': "**La regla.** El Código Penal, art. 398, con las penas aumentadas por la Ley 890 de 2004, sanciona al servidor público que indebidamente use o permita que otro use bienes del Estado, o de particulares, cuya administración, tenencia o custodia se le haya confiado por razón o con ocasión de sus funciones. **Interpretación.** El delito se consuma con el uso indebido; no exige que el bien se pierda, se dañe o no se devuelva. En lo disciplinario, además, la Ley 1952, art. 38, num. 5, obliga a usar los bienes asignados solo para los fines a que están afectos. **En este caso.** Usar la camioneta oficial para una mudanza privada es uso indebido, aunque se devuelva intacta. **Las trampas.** Exigir daño o apropiación; confundirlo con el culposo; creer que pagar el combustible lo resuelve.",
+'M11q38': "**La regla.** El Código Penal, art. 398, describe el peculado por uso con dos verbos: el servidor que indebidamente use o permita que otro use bienes del Estado que se le confiaron por razón de sus funciones. **Interpretación.** Este caso contrasta con el del conductor: allí el servidor usa el bien; aquí lo presta. Ambas conductas caben en el mismo tipo penal. No hay apropiación, porque el bien vuelve y no se dispuso de él como dueño. **En este caso.** Prestar el videoproyector a un familiar para un evento privado es permitir que otro lo use indebidamente. **Las trampas.** Creer que solo responde quien usa el bien; llamarlo apropiación; justificarlo porque el bien no hacía falta ese fin de semana.",
+'M11q39': "**La regla.** El Código Penal distingue: el art. 397 sanciona al servidor que se apropie de bienes del Estado (peculado por apropiación); el art. 398, al que los use o permita que otro los use indebidamente (peculado por uso); y el art. 400, al que por culpa dé lugar a que se extravíen, pierdan o dañen (peculado culposo). **Interpretación.** La diferencia está en la conducta y en la intención: apropiarse, usar indebidamente o descuidar. **En este caso.** La servidora llevaba el portátil para una diligencia oficial (uso debido) y lo olvidó por distracción, sin ánimo de quedarse con él: la conducta que podría configurarse es la culposa. **Las trampas.** Presumir apropiación por la pérdida; llamar uso indebido a un uso oficial; creer que el descuido nunca tiene consecuencia penal.",
+'M11q40': "**La regla.** En la toma física se cuentan las existencias y se comparan con el saldo del kardex. Si el físico es menor, hay un faltante; si es mayor, un sobrante. En ambos casos se buscan los soportes y la diferencia se informa por escrito para que se revise; no se ajusta en silencio ni se repone a escondidas. **Interpretación.** El kardex refleja lo que debería haber según los soportes; la toma física, lo que hay. **En este caso.** 30 + 50 − 62 = 18 paquetes según el kardex; hay 15: faltante de 3, sin soporte que lo explique. El auxiliar informa por escrito al jefe. **Las trampas.** Llamarlo sobrante; ajustar el kardex sin informe; reponer con dinero propio.",
+}
