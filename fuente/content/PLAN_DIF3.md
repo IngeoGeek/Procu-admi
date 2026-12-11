@@ -20,3 +20,4 @@ Estado:
 - M17: 14 (M17q36-q49), Decreto Ley 019 de 2012, Ley 1757 de 2015 y Ley 1618 de 2013; todos verificados.
 - M01: 13 (M01q37-q49), Constitución arts. 276-278, 281, 284 y Decreto Ley 262 arts. 7, 8, 17, 22, 25 y 27; todos verificados.
 - M10: 12 (M10q62-q73), Excel (referencias, BUSCARV aproximada, SI anidado, DIA.LAB/DIAS.LAB con festivos 2027, CONTAR.SI.CONJUNTO con fechas, PROMEDIO.SI, SUMAPRODUCTO, TEXTO) y suplantación; cálculos comprobados con Python.
+- M09: 11 (M09q37-q47), documentos de oficina: tipo de documento, lenguaje claro y respuesta de fondo (Ley 1755 arts. 13 y 17), datos personales en circulares (Ley 1712 art. 18), actas, y cálculos de informes, cuenta de cobro y pedido comprobados con Python; sin cifras de la GTC 185.
