@@ -25,3 +25,4 @@ Estado:
 - M02: 10 (M02q39-q48), Decreto Ley 262 de 2000 con el Decreto Ley 1851 de 2021 (arts. 9-13, 15-18B y 20): reparto entre dependencias; todos verificados.
 - M11: 9 (M11q44-q52), almacén: promedio ponderado, PEPS, punto de pedido, cobertura, reparto proporcional, pedido por cajas, recepción, conciliación de la toma física y corrección del kardex; cálculos comprobados con Python.
 - M03: 7 casos d3 (q50-q56): arts. 122, 125, 126, 127 y 128 de la Constitución, leídos en el normograma de la PGN. chk sin problemas.
+- M14: 6 casos d3 (q41-q46): dilemas de competencias apoyados en Ley 1437 arts. 7 y 9, Ley 1755 arts. 14, 15 y 21, DL 019 art. 9, Ley 594 art. 15 y Acuerdo AGN 001 de 2024. chk sin problemas.
