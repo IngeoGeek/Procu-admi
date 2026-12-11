@@ -26,3 +26,4 @@ Estado:
 - M11: 9 (M11q44-q52), almacén: promedio ponderado, PEPS, punto de pedido, cobertura, reparto proporcional, pedido por cajas, recepción, conciliación de la toma física y corrección del kardex; cálculos comprobados con Python.
 - M03: 7 casos d3 (q50-q56): arts. 122, 125, 126, 127 y 128 de la Constitución, leídos en el normograma de la PGN. chk sin problemas.
 - M14: 6 casos d3 (q41-q46): dilemas de competencias apoyados en Ley 1437 arts. 7 y 9, Ley 1755 arts. 14, 15 y 21, DL 019 art. 9, Ley 594 art. 15 y Acuerdo AGN 001 de 2024. chk sin problemas.
+- M16: 6 casos d3 (q65-q70): CPACA arts. 56, 69, 72, 76, 83, 86, 91, 92 y 97, leídos en el navegador; fechas de 2027 con festivos calculadas con Python. chk sin problemas.
