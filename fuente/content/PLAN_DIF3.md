@@ -24,3 +24,4 @@ Estado:
 - M15: 11 (M15q49-q59), Ley 489 de 1998 (arts. 9-12, 14, 38 par. 1 y 69) y Decreto 2591 de 1991 (arts. 5, 6, 8, 10, 23, 25, 27, 29, 31 y 52); fecha de la tutela transitoria comprobada con Python; todos verificados.
 - M02: 10 (M02q39-q48), Decreto Ley 262 de 2000 con el Decreto Ley 1851 de 2021 (arts. 9-13, 15-18B y 20): reparto entre dependencias; todos verificados.
 - M11: 9 (M11q44-q52), almacén: promedio ponderado, PEPS, punto de pedido, cobertura, reparto proporcional, pedido por cajas, recepción, conciliación de la toma física y corrección del kardex; cálculos comprobados con Python.
+- M03: 7 casos d3 (q50-q56): arts. 122, 125, 126, 127 y 128 de la Constitución, leídos en el normograma de la PGN. chk sin problemas.
