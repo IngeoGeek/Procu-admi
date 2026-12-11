@@ -78,6 +78,11 @@ if '--largas' in sys.argv: print('largas:', longest)
 
 PLAN = open(os.path.join(ROOT, 'content', 'plan.md'), encoding='utf-8').read()
 PLAN_APP = re.sub(r'^# ', '## ', PLAN, count=1)
+from dif3 import SUBE as _SUBE3
+_ids3 = {q['id'] for q in qs}
+assert not set(_SUBE3) - _ids3, set(_SUBE3) - _ids3
+for q in qs:
+    if q['id'] in _SUBE3: q['d'] = 3
 DATA = {'pyr': [], 'ejes': [], 'notas': [], 'gnotas': [], 'ensayos': ensayos.ENSAYOS, 'grupos': ensayos.GRUPOS, 'podcasts': [],
         'meta': base.META, 'lib': base.LIB, 'mods': mods, 'qs': qs, 'cards': cards, 'terminos': base.TERMINOS,
         'orden': {'ambas': base.ORDEN}, 'plan': PLAN_APP}
