@@ -18,3 +18,8 @@ M07-M10 listos
 M11-M12 listos
 M13-M14 listos
 - M15-M17 listos. Total 500 casos (v1.3). Balance: correcta más larga 37 %.
+
+## v1.4 (11 dic 2026)
+- 100 casos nuevos en archivos `x_Mnn_e.py`, estilo calibrado: caso ≥ 280 caracteres, enunciado ≥ 100 con el marco normativo, opciones de 85 a 155 caracteres con razón máx./mín. ≤ 1,35 y la correcta casi nunca la más larga.
+- Reparto: M16 12, M13 9, M15 9, M04 8, M05 8, M06 8, M10 8, M12 7, M17 6, M07 4, M09 5, M14 4, M01 3, M03 3, M11 3, M08 2, M02 1.
+- Total 600 casos. Balance global: correcta más larga 31 %.
