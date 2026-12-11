@@ -15,3 +15,4 @@ Reparto: M01 13 · M02 10 · M03 7 · M04 3 · M05 21 · M06 20 · M07 20 · M08
 Estado:
 - M05: 21 (M05q53-q73), Ley 594 y Acuerdo AGN 001 de 2024; 2 con v=False (q67 destino de la transferencia secundaria, q72 borradores).
 - M06: 20 (M06q53-q72), Ley 1755, Ley 1437 y Ley 594; todos verificados.
+- M07: 20 (M07q53-q72), Ley 1755 y Ley 1437; todos verificados; fechas 2027 con festivos.
