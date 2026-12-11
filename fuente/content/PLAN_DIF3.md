@@ -19,3 +19,4 @@ Estado:
 - M13: 19 (M13q55-q73), Ley 87 de 1993 (arts. 2, 3, 4, 5, 6, 9, 11, 12, 13 y 14) y cálculos de indicadores comprobados con Python; todos verificados.
 - M17: 14 (M17q36-q49), Decreto Ley 019 de 2012, Ley 1757 de 2015 y Ley 1618 de 2013; todos verificados.
 - M01: 13 (M01q37-q49), Constitución arts. 276-278, 281, 284 y Decreto Ley 262 arts. 7, 8, 17, 22, 25 y 27; todos verificados.
+- M10: 12 (M10q62-q73), Excel (referencias, BUSCARV aproximada, SI anidado, DIA.LAB/DIAS.LAB con festivos 2027, CONTAR.SI.CONJUNTO con fechas, PROMEDIO.SI, SUMAPRODUCTO, TEXTO) y suplantación; cálculos comprobados con Python.
