@@ -6,7 +6,7 @@ App de estudio sin internet (PWA) y plan completo para el concurso de la **Procu
 - **Plan de estudio:** [PLAN.md](PLAN.md) (también dentro de la app: Estudiar → «Ver el plan completo»).
 - **Respaldo en un solo archivo:** `descargas/estudio-pgn-243-un-solo-archivo.html` (se abre directo en el navegador, sin instalar nada).
 
-## Qué trae (versión 1.5, 11 de diciembre de 2026)
+## Qué trae (versión 1.6, 11 de diciembre de 2026)
 
 | Contenido | Cantidad |
 |---|---|
@@ -28,6 +28,10 @@ La opción correcta es la más larga solo en el 28 % de los casos, y las opcione
 | 2 · El trabajo del auxiliar | M05 Gestión documental I · M06 Gestión documental II · M07 Atención al usuario y derecho de petición · M08 Expedir copias y proteger la información · M09 Documentos de oficina · M10 Herramientas ofimáticas · M11 Inventarios y almacén · M12 Control de asuntos, términos y soportes |
 | 3 · Gestión y competencias | M13 Sistemas de gestión: MIPG, calidad y control interno · M14 Competencias comportamentales de la PGN |
 | 4 · Derecho administrativo y servicio al ciudadano (nueva en la v1.2) | M15 Organización del Estado, control y protección de derechos · M16 El procedimiento administrativo (CPACA) paso a paso · M17 Servicio al ciudadano, accesibilidad y trámites |
+
+### Novedades de la versión 1.6
+- Más → Banco de preguntas: total, activas y conteo por fase, tipo de competencia y dificultad, calculados desde los datos.
+- «Ver banco completo» muestra el número de preguntas y ya no menciona un banco externo que esta app no tiene.
 
 ### Novedades de la versión 1.5
 
