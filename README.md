@@ -6,7 +6,7 @@ App de estudio sin internet (PWA) y plan completo para el concurso de la **Procu
 - **Plan de estudio:** [PLAN.md](PLAN.md) (también dentro de la app: Estudiar → «Ver el plan completo»).
 - **Respaldo en un solo archivo:** `descargas/estudio-pgn-243-un-solo-archivo.html` (se abre directo en el navegador, sin instalar nada).
 
-## Qué trae (versión 1.7, 11 de diciembre de 2026)
+## Qué trae (versión 1.8, 12 de diciembre de 2026)
 
 | Contenido | Cantidad |
 |---|---|
@@ -28,6 +28,10 @@ La opción correcta es la más larga solo en el 25 % de los casos, y las opcione
 | 2 · El trabajo del auxiliar | M05 Gestión documental I · M06 Gestión documental II · M07 Atención al usuario y derecho de petición · M08 Expedir copias y proteger la información · M09 Documentos de oficina · M10 Herramientas ofimáticas · M11 Inventarios y almacén · M12 Control de asuntos, términos y soportes |
 | 3 · Gestión y competencias | M13 Sistemas de gestión: MIPG, calidad y control interno · M14 Competencias comportamentales de la PGN |
 | 4 · Derecho administrativo y servicio al ciudadano (nueva en la v1.2) | M15 Organización del Estado, control y protección de derechos · M16 El procedimiento administrativo (CPACA) paso a paso · M17 Servicio al ciudadano, accesibilidad y trámites |
+
+### Novedades de la versión 1.8
+- Simulacro con mezcla de dificultad: en Practicar → Simulacro cronometrado → «Dificultad de las preguntas» se elige solo dificultad 3, 2 y 3 mitad y mitad, que predomine la 3 o la 2, un tercio de cada una, o porcentajes propios. La app muestra cuántas preguntas saldrán de cada nivel y cuántas hay en los ejes elegidos; si no alcanzan, lo dice y ofrece completar con el nivel más cercano.
+- El resultado del simulacro muestra los aciertos por dificultad, y «Últimos simulacros» recuerda la mezcla usada.
 
 ### Novedades de la versión 1.7
 - 191 casos nuevos de dificultad 3 (la más alta), para llegar a 300 casos de ese nivel y 991 en total. Pesan más gestión documental (41), atención al usuario y servicio al ciudadano (34), MIPG y control interno (19), funciones y estructura de la PGN (23), ofimática y documentos de oficina (23) y organización del Estado (11); el resto se reparte en los demás módulos. Cada artículo citado se verificó en el normograma oficial.
