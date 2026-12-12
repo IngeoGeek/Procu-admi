@@ -6,7 +6,7 @@ App de estudio sin internet (PWA) y plan completo para el concurso de la **Procu
 - **Plan de estudio:** [PLAN.md](PLAN.md) (también dentro de la app: Estudiar → «Ver el plan completo»).
 - **Respaldo en un solo archivo:** `descargas/estudio-pgn-243-un-solo-archivo.html` (se abre directo en el navegador, sin instalar nada).
 
-## Qué trae (versión 1.8, 12 de diciembre de 2026)
+## Qué trae (versión 1.9, 12 de diciembre de 2026)
 
 | Contenido | Cantidad |
 |---|---|
@@ -28,6 +28,11 @@ La opción correcta es la más larga solo en el 25 % de los casos, y las opcione
 | 2 · El trabajo del auxiliar | M05 Gestión documental I · M06 Gestión documental II · M07 Atención al usuario y derecho de petición · M08 Expedir copias y proteger la información · M09 Documentos de oficina · M10 Herramientas ofimáticas · M11 Inventarios y almacén · M12 Control de asuntos, términos y soportes |
 | 3 · Gestión y competencias | M13 Sistemas de gestión: MIPG, calidad y control interno · M14 Competencias comportamentales de la PGN |
 | 4 · Derecho administrativo y servicio al ciudadano (nueva en la v1.2) | M15 Organización del Estado, control y protección de derechos · M16 El procedimiento administrativo (CPACA) paso a paso · M17 Servicio al ciudadano, accesibilidad y trámites |
+
+### Novedades de la versión 1.9
+- Simulacros cortos: ahora se pueden hacer de 5, 10 o 15 preguntas, con 5, 10 o 15 minutos.
+- Pausar y retomar: en un simulacro o en una práctica (también la de un solo módulo) está el botón «Pausar y guardar». La sesión queda guardada en el teléfono con sus respuestas, sus marcas, la pregunta en que iba y el tiempo que quedaba, con el cronómetro detenido. Se retoma desde Inicio o Practicar, aun después de cerrar la app. Si sale a otra pestaña en medio de la sesión, también queda en pausa. Si empieza otra sesión con una en pausa, la app avisa antes de descartarla.
+- Para un simulacro por capítulo, deje marcado un solo eje en «Ejes».
 
 ### Novedades de la versión 1.8
 - Simulacro con mezcla de dificultad: en Practicar → Simulacro cronometrado → «Dificultad de las preguntas» se elige solo dificultad 3, 2 y 3 mitad y mitad, que predomine la 3 o la 2, un tercio de cada una, o porcentajes propios. La app muestra cuántas preguntas saldrán de cada nivel y cuántas hay en los ejes elegidos; si no alcanzan, lo dice y ofrece completar con el nivel más cercano.
