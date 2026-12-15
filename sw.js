@@ -1,5 +1,5 @@
 /* Service worker: la app completa queda guardada en el teléfono */
-const CACHE = 'estudio-pgn-ec3eec16f0';
+const CACHE = 'estudio-pgn-e77c1bb39a';
 const ASSETS = ['./', 'index.html', 'manifest.webmanifest', 'icons/icon-192.png', 'icons/icon-512.png', 'icons/maskable-512.png'];
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(ASSETS)).then(() => self.skipWaiting()));

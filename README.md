@@ -6,7 +6,7 @@ App de estudio sin internet (PWA) y plan completo para el concurso de la **Procu
 - **Plan de estudio:** [PLAN.md](PLAN.md) (también dentro de la app: Estudiar → «Ver el plan completo»).
 - **Respaldo en un solo archivo:** `descargas/estudio-pgn-243-un-solo-archivo.html` (se abre directo en el navegador, sin instalar nada).
 
-## Qué trae (versión 1.9, 12 de diciembre de 2026)
+## Qué trae (versión 2.0, 15 de diciembre de 2026)
 
 | Contenido | Cantidad |
 |---|---|
@@ -28,6 +28,11 @@ La opción correcta es la más larga solo en el 25 % de los casos, y las opcione
 | 2 · El trabajo del auxiliar | M05 Gestión documental I · M06 Gestión documental II · M07 Atención al usuario y derecho de petición · M08 Expedir copias y proteger la información · M09 Documentos de oficina · M10 Herramientas ofimáticas · M11 Inventarios y almacén · M12 Control de asuntos, términos y soportes |
 | 3 · Gestión y competencias | M13 Sistemas de gestión: MIPG, calidad y control interno · M14 Competencias comportamentales de la PGN |
 | 4 · Derecho administrativo y servicio al ciudadano (nueva en la v1.2) | M15 Organización del Estado, control y protección de derechos · M16 El procedimiento administrativo (CPACA) paso a paso · M17 Servicio al ciudadano, accesibilidad y trámites |
+
+### Novedades de la versión 2.0
+- Simulacro con retroalimentación inmediata: en Practicar, «Retroalimentación» → «Inmediata, pregunta por pregunta». Al elegir una opción y marcar qué tan seguro está, la app muestra enseguida si acertó, la razón de cada opción, la explicación ampliada y el fundamento. Conserva el navegador (con la cuenta de correctas), las marcas y «Pausar y guardar». El puntaje se registra al entregar, como en el simulacro normal. «Al final, como en el examen» sigue igual.
+- Repasar simulacros: cada simulacro queda guardado con sus respuestas. En Practicar → «Últimos simulacros» → «Repasar» (o «Ver todos y repasarlos») se ve cada pregunta con su respuesta, la correcta, la razón de cada opción y el fundamento, con filtros Todas, Falladas, Acertadas con duda y Marcadas. Desde ahí puede practicar las falladas o repetir el simulacro con retroalimentación. Los simulacros hechos antes de esta versión no guardaron el detalle y no se pueden repasar.
+- Minutos: nueva opción «Sin límite», para estudiar sin cronómetro.
 
 ### Novedades de la versión 1.9
 - Simulacros cortos: ahora se pueden hacer de 5, 10 o 15 preguntas, con 5, 10 o 15 minutos.
